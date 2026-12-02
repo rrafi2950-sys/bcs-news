@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02",
- "generated_utc": "2026-12-02T11:04+00:00",
+ "updated": "2026-12-03",
+ "generated_utc": "2026-12-02T21:45+00:00",
  "items": [
   {
    "t": "Keep the veto, reform climate diplomacy: Lessons from COP31",
@@ -11,22 +11,6 @@
    "sc": 7
   },
   {
-   "t": "Climate crisis makes current El Nino six times more likely and stronger: Study",
-   "c": "Climate & Environment",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0lmcVItZzE4WTRwRGU1YW1Td1BEMDg3anp6aUktNy1WTUltM3dmeW5PUVNHczVuNDBPd1JUZHZScVY4QXdjTWMtVEdJTXNfNTNuTURfRW8xZzdpUmZ6V3c1ZFF2TXFETVlCcDJ4dmtsa0g2OVBDWWtxNWc3dGstOFBCVWdEbEdQTHNEaTBzeVpseVlmQ25LcnRzb19vSUZOVzBjbGNhdF9NeDdXZ3VMeEQ4S3FHTXhUNUE2WUN2ckh5QQ?oc=5",
-   "d": "01 Dec",
-   "sc": 5
-  },
-  {
-   "t": "Bangladesh seeks equal access to peaceful nuclear technology for developing countries",
-   "c": "Science & Tech",
-   "s": "Dhaka Tribune",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWVNacmdLYnZRR1dlbDFXY2pwZ0dCWE10dXdfd1MwMXpodDh2MnJPQ2IwX1ljTHNXUmdEZC1ROEw4NXl6U1llSVVvOWRpZGc5QjVoaDA3Nk9UMUxnRDNLQU56azROaHFpa2VrOUF3a2FQVXMtcnM1NHY1S3UwUnhKdkROQkJ0SUZyS2JJcG5jd0t0al9JdDFtLUR5T0pwS2VqSEdxUFJkU2htV2hmVHBjaHZB0gG3AUFVX3lxTE5yc0tjQmtmeGV3T3lJT01IM1FjQ2hkcndVS3F4UjNNVEh4aXZKcnVUa2c1dVlEVTB6eDlSRzhXdGEyRmxaUHpFT1NCZlp3ZDdKeW8ydXhFMVZpZU1JZzFTZ25QdHkwM2xhWHBzdGdoVjh4MTFYbGNSZmZtY3VHaENQNk9QXzVwT1liWHYySU1GRndEMlp5RmpYMDNoWldKaUpGRlZPbThaOU5kcThOQi1UeFloNXFOVQ?oc=5",
-   "d": "01 Dec",
-   "sc": 5
-  },
-  {
    "t": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
    "c": "Science & Tech",
    "s": "UN News",
@@ -35,34 +19,50 @@
    "sc": 5
   },
   {
-   "t": "ত্রয়োদশ সংসদ নির্বাচন বানচালে শুধু টিকটকেই ১৮ কোটির বেশি পোস্ট করা হয়েছিল: কমিশনার সানাউল্লাহ",
-   "c": "Human Rights / Governance",
+   "t": "Is Bangladesh heading towards a food crisis affecting nearly 18 Million people?",
+   "c": "International Affairs",
+   "s": "TBS News",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVFlTUxIeHhDZkZ1cHg0WVUxV09udW9ER3Q1d050LVBxajlPb2ZKZzlkcEZvcmljVVI2Y2pfaFdSYVNJSXgtUElRWnJiUHl3VUtoSVJlelh0QzZ1MVptb1U1TzJTX3I1SERHVWcxOTFpSXYyaGdkREFlY1hfSmdSVXVpRjdWdVcxTmVKeWJqNnlnRjBwUXg2YkVKdDRMU213RGdETU40MFViU0xwaVN1TE9BbHFIYU5oSWpyRXF5Y1dxZw?oc=5",
+   "d": "01 Dec",
+   "sc": 4
+  },
+  {
+   "t": "Could Iran push the US economy into a historic crisis?",
+   "c": "Economy",
+   "s": "TBS News",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWpFcEpDZlpmampiQ2JlSC1mc0xXT2ljQWc1ZlNuUU5ZczNTUGZucG5YMFVXSWtvY0Q3LW9IZTY4NVhNQ254RmpFd3pQWFdOLTRNNlBzeUlUVTkyX3FTVG1VUWl0RUs2dDVqQWZCY0ZUVTd5TlNtYnA3cU9wT0ZxRjZZN3dxMG8yZ0NkYjdNeUlnRF9YM1E?oc=5",
+   "d": "01 Dec",
+   "sc": 4
+  },
+  {
+   "t": "Three women injured in gas cylinder explosion in Manda",
+   "c": "Bangladesh Affairs",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3l4ZkVNRk9JVG9yUjNJTDZnMHZ5a29wdkNWXzNkVHB0dzM0WUlfRWhnSE1KRVFIUkhUZFk2bHNYX3hyMGRLQXBhbUx0YnlnZHBWSFpYb2Q0RUtZOWs4OVhac01zWHJmUDFDbWRtbjZrMWdsUVp3akhkYld4NmJzMUd2N3BSTXRQZGxoRjBFSmpvVTdMckxPenpPWjI0M3JIb0JN0gGoAUFVX3lxTE9pdm5VLWhQLWY1QmJFN0ozWWhLSk1FVnRaMWNxWmoxRDZQQm5EM2RnRHBfREdSTS1hMUNjeGluTXFleWtqZjgtM09adnZSRFZFbFp3WmdKdXNTY3dfUUh1N0p1Tm54NXQ0c0FDTjV4dDdqeklLS2lBY1VlejN4QlhVQnVzTUw0M29LRkVsYk1ReE45aXk0U1lyREdsVGoySDdXU1I4N3AwdQ?oc=5",
+   "d": "03 Dec",
+   "sc": 3
+  },
+  {
+   "t": "ইউক্রেন যুদ্ধ বিশ্বে ছড়িয়ে পড়ার ঝুঁকি বাড়ছে: মার্কো রুবিও",
+   "c": "International Affairs",
    "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPcmlkOFAyV1BTTFloVEhkTzhNZks4enJKaUI3UGFQX2RpaVVrWl9NWFR0STZoX2Y4bjJaT1hYN0VkbURnbjBCemUzTk4xUndSR3I3b3N3cnlqQdIBZ0FVX3lxTE9Hc3o3bnJLTlYwMzBXRzRXMjhXRnk1NExYYXhTUDZyNE9vSThUX3dKSEVKaHM5S2VEWW5seWtCdG1OOG91MzctckRHRlBWbVlDS0Rsai1IdFJUT2JtX0x1YzlKWTlleWM?oc=5",
-   "d": "01 Dec",
-   "sc": 4
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lYjZBSlEtQ0M3Tld5MkNyTTE4T2xwYk9tUWZJVEp1T18yV05MLVIxajdpZ0hkTTN2MmhhMTdlZ19NMld1ZE4zTExFRXBlNmhZb2xsc096VTBRWGvSAWhBVV95cUxQejJXMU9fX2FLbmhzNXF6S09henZkRjRXNVR3cVNhNU9yYk5UdEs0cmVKREtPcnREdGQ1OUlOeFM4QWYyLVBvUGE4OEtOc3VDalp4ei1pNnhhZFdGT08yd2trZWVjVVU3LQ?oc=5",
+   "d": "03 Dec",
+   "sc": 3
   },
   {
-   "t": "Modi pushes parliament expansion, women's quota to counter opposition",
-   "c": "Bangladesh Affairs",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWRtcElybXNrMXRNU3JTOEVnM1NYZmRLbUhUbnJFOWkyallmM3NkdDJKYmNtaGkyTlVPTUplTzMzUjNQekM5cE1MUUh5ZXlJdjl5MFBYcEhQeVJOTWlzOWNsWnp1OXIybTlQTGF6X3cxaEdxQXpvT2VQOWxuejVGb2JnRFN4YkxDM1k2Um5TMFR4Z1RoQWxwRDR3OWhFejQzQkxtY0p6LTFaSVc1S0s5djNrcWx4LTdTN1NjQWNnMHNTaTTSAc8BQVVfeXFMT1FOb2tGTzV1RGxCNzN5SFQxWGVuMTZ0OWRvZC1adEc3YUFzX2gwQjNVdHBzWUhMbWxwNFNneW9HQWlZWFc0WmlLWEhpWjg1U3V3MzBzRXNXTnlETlNqak5jVGRnWENYVFo1MEpKYWdETnVvZ25WMy01TDR1OFlEbG1sMHlyaDNKdnFDcnFHQ2JTaHZ0ZTZMRklmRFhyRlMyVWtHZjNuLWI4dGF4VmQ2cm5TdjBsaDU3UFZ5eFNoNnNVSnM3U1dJWkJhMVBvWFlR?oc=5",
-   "d": "01 Dec",
-   "sc": 4
+   "t": "Pubali Bank wins 16th ICMAB Best Corporate Award",
+   "c": "Economy",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaVNRSXRDNndrV2JfQ09zNFpnemlReldsTHRXUEhjUlVSRWdqWGVXRUJNYndHNmRDcTJrTFBsS2lPbUpkdE1uQUdKLXNqZEZVU2FCYUJtNjdPUDBJc01XVk5BR0RtZFRQWjFSY3UxcTQwdl9OclBlS3ZJVEZXZ01zYmx2aXR6aTRZejh6V3JZTGxNMXAtcmRXY2NDTlBFV1Yw0gGmAUFVX3lxTFAtaGFwckQ0cmtDejFNMGtHak1ZRnJxdVA1cHJwQWZmRTNXOHJYOUlaWUkydWszcEJvM2VEaEpzbXptd2hMLVpvbVctSVRGNHhRTGIxbURJUlZTT21xT08tMzJtZHRrTVE4TGl2NHUxQU5wU0pMamJjVkoxZS1zLWloc0ZUOUtpS0tvY1hQTjA0RTRxaVdzOGVIcXNGTmlab2c3MUdZc0E?oc=5",
+   "d": "02 Dec",
+   "sc": 3
   },
   {
-   "t": "Fathoming impacts of energy crisis",
-   "c": "Bangladesh Affairs",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0lTQzJhYkcxWkJsazNIcncwN0pKdmJzZ1lYbTNfY3MySzhIZmdYVTd4RnlHV3VXdHVuUlFrNkM0UFdBSEZfZTNySnpHS0x6NURfaXpKWnR6QWw3OUFMbWFsbHRRX1ZiX3dxSHVrNWZNa2k4ZmwtR1dOVmYxNm1pVUtxbnhKdkxSRUtEbHN2cGUtNElUcXdWZnFfTUzSAagBQVVfeXFMT3NmcV9LOFhSeHhXanA1MW0zNTk0WG9qTjBfekpyaUhXWURBTkpZbk5hdFZnbUxaTmxIVG5vY04xbXpEeEZIdFZzb0NSd1NZUXNyNzFUUkYzNGpmNlptV0NnX2JORmhhaHRUMWNLSjhfeU5zQWZCZ2N3NTlRWkJzOHdoS2xLdGd1dXBDaGxRYl9fVTFhUDRvVjBRUnJON0RhSHgyaVQ1OW80?oc=5",
-   "d": "01 Dec",
-   "sc": 4
-  },
-  {
-   "t": "All nations should have access to peaceful uses of nuclear tech",
-   "c": "Science & Tech",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjZLQjdzNkFIUWhJZy1YdE9XZEppNlZiYnZxWklsZEdUMmcyOWpwczBVX1JWeDVMQW1Bc0hVMXZGMkktMWgtQnRJcThBdTNqZ0JRRXZXMThENnFEeFlTMXhPd1laZzhzWnZkVjJvRF9XNTFTQUlZem1VOUVqU0VoRnJzbzFoclIweU5CbEN6UHNnTXI1T1kzRWdNaXVJeUxzVXhKZEFtaHhEQnJJY0lGVFNvbXV5TXJ2SUN5NkFYVkQwckXSAc8BQVVfeXFMUEtNZEJVc1RRMnZvWHgtaFBwT1JpSUpMYkRJX0xodU9KeGRZdmZ5ZXp3TkNjZ2RQYTB3d3FzYlh5YkNMYnF6ek1kek1kNmlRRy1oS3U1Q2ljclNMSGNWUjRfWW1PTUxGZnVSbTVUYTNNVEhVSFJDTXNOaTNxRE9jbUt0OXVWa1p2RTdHcGx6MkZEWW9GS3AtN3JBVUJXTTAya25Cak84NDZhVzdXd2xVYk1qQzBSU1dyWlkydU5LS1NVcVI1aW9rbk5wLXdIZVlZ?oc=5",
+   "t": "ডাম্পিং করে বিশ্ববাজারে পণ্য বিক্রির সামর্থ্য বাংলাদেশের নেই: বাণিজ্যমন্ত্রী",
+   "c": "Economy",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtcXZ3RlhXVFlZNEN5TktldThoOEM0Q09fbTYtaHM5SXJyWXpOX2RzMkh5M19rYjM4ODY0OGNsaVNWbVVRUmRxdko1UzV1OHhhTHJiRDBQdkpwMXEwYTVuTlhqdUwtT1nSAXRBVV95cUxPTFk3a1dxdVVuUUFadC1Ic0JVS0xzdzZRN3VOeWFpZ0loUENJNndiX29oT2JMU2JUTDVnNjlOMlFvVk53S0tYN2ZHanFZU2czVUZOcHJyWnYtRzlDZW5IVG0yaGJ0eGZxX200T2h1dlNGdnF2cA?oc=5",
    "d": "02 Dec",
    "sc": 3
   },
@@ -91,26 +91,138 @@
    "sc": 3
   },
   {
-   "t": "President urges national unity to protect democracy",
+   "t": "Inaugural ICC Women’s Champions Trophy schedule announced",
    "c": "Bangladesh Affairs",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXR6ZklHdjVwYU1IMW03bzFzVUlTb0hYanlydW1UYjlQaEJORXpYYU1jUlI1Z09CMHR1T0RZdFp0S1pRNHNPTUdvTDRUdGdXTDl0VS1jeVlRa2ktWGd6VWtvM0lHVmxCaVFZbUp1Y2RBZVVveDI3eW1ua28yanJ5dTI5LVJTc0ViOWcxeWl2R3VlOVBWdW1ua3kzZTV2VXppMXNueUVJMVpSTFQ3dlR3NGx2N3rSAcABQVVfeXFMTkNvV2VuRlBDenhpYzc0MVZjZGZaT3hEQ0lDSVIzWlZqVWphb1d4d1YycXphVDlLa1NLc21KNnR6Q2N6ZUdTQ3Z6c0ozaW80aktIUGdPYlhnVnN2NmlDbG9kWEl5ckZaY1JVenBhTHJ0YlRfZHZwb29vS1BfU2dINnhSOUVRbWRlQnZVN0tPbDFncVNtdThqckNKUW10dVFUUUJGRk1haTAzMzczUU42dkdzMDQycmFuZTFvUWgweWhk?oc=5",
-   "d": "01 Dec",
-   "sc": 3
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmhaMkZiQ0ZvU3ozTGZhYnNIaGRHMVFRVHc3X3dDZjhKZ2J1OTNuUmlJRTJYZEVFWWRONGMwbno4X2kzQk11UldJaG0xR3R5VUNidXIxNGxCZktSOWJfOEEwaEtpVkpjVnBZQWxEMWdMV0pTTFBJZFZOR0VHSHFGRkFiMlJwZjNlZTAzTHZMcGlMdWdLNE01RW5rM1l1MVZmMmxJS0tTandiOEl5blHSAa4BQVVfeXFMTjZoWjJGYkNGb1N6M0xmYWJzSGhkRzFRUVR3N193Q2Y4SmdidTkzblJpSUUyWGRFRVlkTjRjMG56OF9pM0JNdVJXSWhtMUd0eVVDYnVyMTRsQmZLUjliXzhBMGhLaVZKY1ZwWUFsRDFnTFdKU0xQSWRWTkdFR0hxRkZBYjJScGYzZWUwM0x2THBpTHVnSzRNNUVuazNZdTFWZjJsSUtLU2p3YjhJeW5R?oc=5",
+   "d": "03 Dec",
+   "sc": 2
   },
   {
-   "t": "Cabinet fixes new govt office hours, approves tribunal law, tax revisions",
+   "t": "কুষ্টিয়ায় গঙ্গা-কপোতাক্ষ সেচ প্রকল্পের জরুরি সংস্কারকাজ উদ্বোধন প্রধানমন্ত্রীর",
+   "c": "Human Rights / Governance",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rejgtS3FkOGxtY0VnN3Q4UTJJUEdITXlxcG9Qc0ZfclR2d3R3bmlXN3FVbGdyUTViQ1p1emtlaXRpcGwyNE9ZZ0pUcWxKNGVwcUZSN184N21vc0Ja0gFqQVVfeXFMTkZoaGx1ZXV1MmVObVI3bnRiaDg1dVZZbjIwVHB1VVZscFhFWmhxekd4WlVqaGZOV1RoVzdyaERrN1FCVUtjRXE3NzlDSWZxRVdXVHU0TG9PNTA2YjFGbWpsNFRwanl4WVI3UQ?oc=5",
+   "d": "03 Dec",
+   "sc": 2
+  },
+  {
+   "t": "15 quotes by Warren Buffett that will change your life",
+   "c": "International Affairs",
+   "s": "TBS News",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOWNRRElsVkkyM0s0UUFEc2hLSGpfTlliTjZHTEY1Zm9nOHJRSHhFdG9QZFlqUjZDLXhnVmdTOFBzSy1kZ1Fna3QwOW93V1hWVm9KajZmMHR4SnFSeG1lUHF6ZWZSdTY3MUhxM3R5TnFmVWczY2hRYjh2c1Y5alFoRVJnSlVVRGpnaEpRMUtNWXU1LUQ1QnZ2X1E5dw?oc=5",
+   "d": "03 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Rubio warns Ukraine war risks spreading into other countries",
+   "c": "International Affairs",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Will India’s parliamentary expansion trigger a new battle for political power?",
+   "c": "International Affairs",
+   "s": "TBS News",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUDlYNzF0MGtSR2pDbnFjdlJfSU5CaFNKRWIyQnlYZWw1aE5ZMTJtTTlyb3M2Y2l3YUFwdEVkTzdyRVViUHczZGxJbEpvNnpmVF9hWF9iVExsMWhfbjFVa2MxLXdSci1BTGVqU3JhRUpTUTRyR2ZrVVlFdjYtYXJkR1hYLUNYUkdxTm9OZnhIOWtJT25JeDluaGYyS3pJS05MaDhTZXh2eUt6VlgydFVteV9raTI5Rlk?oc=5",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Overdue export bills surge at six state banks",
    "c": "Economy",
+   "s": "The Daily Star",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHlXaS12NmF0ekF3a3dDcV91QUk3Z2xNSzBHcmZvcXpjREo1TVhhWGRka0hrV0MtU0NUd1FISGtUSXRrUEM5YVRHbVZqdm1xQlh0R2ZCbmF6dWdHdFJTRVAzdUFiaUdyS3NrMjZKYzV6ZEFKQ0dUME1zQThaazhiekMtZzYtMzRYNFEyZVNOaWlMMkM0S2lUMk4yWFVnQzdGVjZz?oc=5",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "মুক্তিযুদ্ধ ও গণ-অভ্যুত্থানের চেতনায় সন্ত্রাসের বিরুদ্ধে রুখে দাঁড়ানোর আহ্বান প্রধানমন্ত্রীর",
+   "c": "International Affairs",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VbFVRbDB1a3ZIcHo2ZjZHaWwybUhSRElyOEhhNmlhb3JjcS1ka29NSk15QWk4SF8tcTQtYU5ZTHI0MEdKWjVqUHpoajJxQWVhQ3BxZDQ5dW9LaE5hdHpSMXNCbEE?oc=5",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "PM launches Family Cards for 168,263 women, Farmers’ Cards for 293,981",
+   "c": "Bangladesh Affairs",
    "s": "Dhaka Tribune",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMXI4TVJacGVTazVuSUllbEUxWU84dGQ2MGd6QXJlcjNEOHk2QkRvV0RxVmFwVmdZRmRQVnFzT050bjluVFdpM1Zkc24yVFBSVGQtajdmMTEzY21fc1c5cFNDLWpzeHIxdXZhak9QYzI4WkF0SERNMmdmT2QxUzhRc0tKaDBiQzFRMmxKR0JWaC1OdUh6TmfSAZsBQVVfeXFMTzZjN3JtWE5tVFZwckd1bkoyQU11Vi1NdExGby01eVhEbk5lOTZ3aTRKc3N3Vm9sdFBPSVA3VzlsdXlsSE8tRDJfaHlaWWcza3VsSEI0X3kzSzFtWi1scEctMkZ4anpvOE11UTBxWk9xWEQ3WERIdkpPMGdVdnNmazFDM056SVQxb3phOUx3ekwxc2RvZHoxZDdvTmM?oc=5",
-   "d": "30 Nov",
-   "sc": 3
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFA2Rjh4UEozSkdkZDE5dEs5clAyWmV0SDdpelVYNE53Ql9HNEZ0bFRLVnB3RUlqSEsxd0t3YUxScnNpMmxvUE4yYThMNWxEc1VsWTNGQUEtM19aWVpGa1UxQ25oWlNqX2laRUJLU1Y5cW95RjNsTE1XbkE0blBYS3dBLWFYN0pFcDJGczl0SFRySjlhWTN5eXVXZHhVRi1sR05v0gGoAUFVX3lxTE5mVTcxMWNScFZ3VGZOUWhIeEV4SXZvTmJzWVFOaGdIRk1nUFVJSkduQUZwS2psUXFKdzY1TjlsRlQwSFVzMHBVQkJZYnlGaDRoaHpCQ2xyYld2czk2MGpjdlFKX1c0N0tJMzJRZ1ltWlBTZGlTb3RQZFZoQTNBN2hBam5IRHRiX20zMU5lYTdWZFNRcnlzdlJ1a2o1VzNjRmgzS3RfeFJDdA?oc=5",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Where will Warren Buffett's billions go?",
+   "c": "International Affairs",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Rubio warns of growing threat of Ukraine war spilling over",
+   "c": "International Affairs",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2hZNFNpc1Bpb1ZRNVZmVFRySEpqMTFESHEyc2RMM0paUThGTVRWdFFtNkJDbklQUTVwN2FlRGVEYlpUZGhnd2NwTFFTMTFnREt1eTZBODRMc0xuTElLYUdhUkEzWUZyaGlyeXVvNktlV2ZyZm1MLVZ5dDR0ZEFMcXJvNzhPWDdpdVZhWmxRM2l2dlpLM2ZOd1RfMjVNd9IBngFBVV95cUxOV2hZNFNpc1Bpb1ZRNVZmVFRySEpqMTFESHEyc2RMM0paUThGTVRWdFFtNkJDbklQUTVwN2FlRGVEYlpUZGhnd2NwTFFTMTFnREt1eTZBODRMc0xuTElLYUdhUkEzWUZyaGlyeXVvNktlV2ZyZm1MLVZ5dDR0ZEFMcXJvNzhPWDdpdVZhWmxRM2l2dlpLM2ZOd1RfMjVNdw?oc=5",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "US women stunned by Jamaica in CONCACAF championship",
+   "c": "International Affairs",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmxsSzktOUU4WTJDRGM4SXlqQUtoTzZwRXR6LWxJekFsZks4d2J3NjBvMjQxa2RmTkJYWDlJcWFlV3ZwZGFTbjZ1TlpiM3lRTjVKdVhYbTZUc2xHSXp5azd4M2dCSWxncHQySXRXR1Y0eVZ6cnJBNFhOalVpdGxpRm9tX1VtaXJwTlNpYjg2bU9nSnM40gGaAUFVX3lxTFBHT2JwOEk5YktDXy11elFJMWpJY3F4T3hqQzloejI2djFSR0FkekZFdmVxZVdOQkxZR0dLVVZ5MzBFV01kaWtheDZDN0hkRmJHNWl6NXN2X1E4TXZFWTVVemdsWDlpQndZYVJxQzhVd1dXcnBuSnluS2daUUh4MVptWjA2TWpsc3FueXNTNk5kUlB0aDJYdk5CeUE?oc=5",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Security Council LIVE: Yemen’s renewed war drives record hunger and mass displacement",
+   "c": "International Affairs",
+   "s": "UN News",
+   "u": "https://news.un.org/feed/view/en/story/2026/12/1168917",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "২৯ কেজি ‘সোনার পেস্ট’ এর গন্তব্য কোথায় ছিল জানতে ১০ বিদেশি নারী পুলিশের রিমান্ডে",
+   "c": "Bangladesh Affairs",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSMjIydDFVelNKcXVEeW5fX3Z5NWVORWczTUZvemdmY3NmdGYxYnludXhzOXNCYkhSZmdCOWxUaU1CVmhzVEVpSVFKQ3BHVGhWSldORnU4RGNiM09sUFprdC1qN2LSAXJBVV95cUxPZVVGQmVNenNjZ2N1dDUyQy1jTnRmbUJ0Ym9id2NzOW02MmdKdHYwcUVRazB4TVl1aTRTM3dOY2tOTS0xLUZndU80cEU3M2tQeFpaTXBGZ2hCeDZmZGpQcF9JOTBoLWg2cE5YUGxFYTJKSlE?oc=5",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Warren Buffet Legacy",
+   "c": "International Affairs",
+   "s": "TBS News",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3ZGtrOWFMel9aRHIxVlNER205OUNTakktelRIWDFtSFBFVXM4bHhiVDlnbUlUVkdmNWEtREtuYTdQVkRTdWxsXzZLY2xpR0tHQVVCNnM5Z1RHeEZMcVE?oc=5",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "BRAC University pilot explores combining solar power generation with agriculture",
+   "c": "Climate & Environment",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSXBHZWI5RzFMbXIzdjAtYjBtRktIbDJZazBJTjlQOVhyZGpMZ3UzWldBbWMxalZyRDRaMVJWbXF6MEFRMUlkcGlJaTgwckNZZWZldmxnUWNnd0NJT0VlQXpCdGxERUtzcjVDOGFoUkRSbEQ3TGFSV3B1RmhVcmZTMVNwVEVLTG5MbFZyeHlicGhkNTV4Q1Nwb2ROb3NEZ9IBngFBVV95cUxQSXBHZWI5RzFMbXIzdjAtYjBtRktIbDJZazBJTjlQOVhyZGpMZ3UzWldBbWMxalZyRDRaMVJWbXF6MEFRMUlkcGlJaTgwckNZZWZldmxnUWNnd0NJT0VlQXpCdGxERUtzcjVDOGFoUkRSbEQ3TGFSV3B1RmhVcmZTMVNwVEVLTG5MbFZyeHlicGhkNTV4Q1Nwb2ROb3NEZw?oc=5",
+   "d": "02 Dec",
+   "sc": 2
   },
   {
    "t": "UK to sanction 'Russia's answer' to Starlink satellite system",
    "c": "International Affairs",
    "s": "BBC World",
    "u": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+   "d": "02 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Family unaware as Saudi Arabia executes Bangladeshi man",
+   "c": "International Affairs",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVhGUk4yRjNfOVFRSG8xU0Zzc1VwY3lHNndSaF8zVFBwUXRaWF9qX3BoNlY0MXU5N3ZIeGtDS1RoYUVVRWtTVk02UEpaQ2g5eEJUcDVuMENPNkJqTm1jMkp3R2VGVTBSSTNPLTduR1pERlhFY1Z5dmczWlBySGs0dGo0OEJqNGxOT3ludzJIZFQ0VWZDRjJxTHZJN0hBdEh6Zl9CV3V2MkI1UdIBqgFBVV95cUxPTVhGUk4yRjNfOVFRSG8xU0Zzc1VwY3lHNndSaF8zVFBwUXRaWF9qX3BoNlY0MXU5N3ZIeGtDS1RoYUVVRWtTVk02UEpaQ2g5eEJUcDVuMENPNkJqTm1jMkp3R2VGVTBSSTNPLTduR1pERlhFY1Z5dmczWlBySGs0dGo0OEJqNGxOT3ludzJIZFQ0VWZDRjJxTHZJN0hBdEh6Zl9CV3V2MkI1UQ?oc=5",
    "d": "02 Dec",
    "sc": 2
   },
@@ -131,26 +243,10 @@
    "sc": 2
   },
   {
-   "t": "Fight Nipah virus without waging a war on bats",
+   "t": "Then and now: Warren Buffett's America in 1956",
    "c": "International Affairs",
    "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOekVOMGZPeUlmaFN2MTNKUXVQN1YwTXVfMnFkS1NQLTNCTkZEbFhDVmw3MGZ5YTRNNjI3bjg1UldCRzZ5WEJuZnRGUzdacklPUDNpUl9vZWgzanllUEQtRm41c2JZb19NSE11d0tacW5LMXB4YmxfTFZGYWlaWUhXZXgxODA2U0JmUEdFbUM4dWhMYk52SndWa1lfNWV1QQ?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
-   "c": "International Affairs",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro?at_medium=RSS&at_campaign=rss",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Avengers: Secret Wars",
-   "c": "International Affairs",
-   "s": "TBS News",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzS2VUYU1HaVpVZVlIQkUzZWJXTm5fT1BPemlVUU1QRFlaOXBRZzJYYUZ3SUd2eTVlTHZHYXNrVGZFclRoNk1ieTFLeTdHR2UxenE2bDZxVXYxMGxQelE?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORnA1TWVuYXhld2RVRjZ0WHktWDZPcGQ0Qmpkb3BPMzNKZDZ4dUZ1MUY1V0M4OV9KRlpkVWJMSmZsRkFtdmpBZlB0WVJFTmFrei05LXJWTWlsb1d6dVVScTAzVHk3NVo2U2Z4MnF3aG9sRFh6aTRJeW80NW5NYXZ4bFBFT21JYnhWSjlLdnY1ZFFZaGFuNS1XXzlB?oc=5",
    "d": "02 Dec",
    "sc": 2
   },
@@ -167,14 +263,6 @@
    "c": "International Affairs",
    "s": "BBC World",
    "u": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Energypac Power incurs Tk60cr loss in Q1 despite 37% revenue jump",
-   "c": "Bangladesh Affairs",
-   "s": "TBS News",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZWlraXRyeHA0ODZiZ0xCV0xndE5VQkQyR1RCU0JqQVRBd2JhRHVsVUkwcGJzaXAzWkFIa2xxN2x6YU5KVHlWRUlocXdPbWRNNFZfbDAxSEJOajZDbUJpVnlVUUU5OVU2RGRJV182Q2pfOGNldjNYQ3liS19QLWNaczc4UDcxMUFWMGZzNy1sbnVHYXpISWYwaHBZbDY1ckZiNko4ZFU1VFBBV0Jr?oc=5",
    "d": "02 Dec",
    "sc": 2
   },
@@ -211,66 +299,10 @@
    "sc": 2
   },
   {
-   "t": "Decathlon for boosting backward linkages",
-   "c": "International Affairs",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUtHQ19Wdzl6aVdiSGZVTFVjSzFVeWZMY211aGVyVnN3NG1EWXJRTUJ0X1dEVENhMXg0LWxhZXhwbzBHMFU3VDdhTUZjWWdMM2ZvUW1xV3RMeUVtVmZjMXphdndpeXFCQlcxdnhBX2ZiNVkxSGMtWHI3TlNrbjFWT1dCMkF3ZnVFRFZIMGRweGZzS1RpS1JJdmIwbFRyaDZKR05zRXpMX0HSAbQBQVVfeXFMTXJWUUZNQmRFYmVwZUtxS0poSWNlSnBDZ2RsaWtkR1lidVNoRmxDUHFwLVdIOG5wVXFlQVJXQmh5c1V6Tjl3ZWFqOUI1aGZSWGRhcmdhTVFkWVJqMjRjaUtFZ1VtVmRsQVJWQmRSSkdYY2RxbWxZS1F5X3J1el9qZndobm1YVFRVQkloMUFPNkpIYnhCOVJsTFhwN0trWi04bWtpN1VaUGx2bUxXcmZod21lSE1W?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "মিরসরাইয়ে অর্থনৈতিক অঞ্চল পরিদর্শনে শিক্ষামন্ত্রী ও চীনা বিশেষজ্ঞ দল",
-   "c": "Education",
-   "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FSDFNdFlQTE9pVmtEMXctbVM3QThDOTZwM2dKamk1bkJsc0U0UGtOcU9JRGxkYmxiUDBnOUhmbVVGdnBzRmpZajlGYjF5Y0Z4NmFONFRyNHIyQ3BrRjhzM0NwTWlKOUl3dlFUWGJFYw?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
    "t": "The Spanish left had a successful, viral online campaign. They still lost the election",
    "c": "Human Rights / Governance",
    "s": "Dhaka Tribune",
    "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVlXcUtJWFVaVW9vRWxVaU5KV3FubDhaZWdianRqLTBxejlBZmg5eWJRemZacS00ZHdFbEZxOWpBRGt0aXdSbmEtdEFiNWpVZGJwYXNJbVB2THVhQy1BOVdMN1ZDMDRRWU9mRVRiSWlQR2Y5V3BrNlR6SXdOUERSMFMtX3U1LTlobUthSVg5cHNjY2pQVURON1pQNmTSAaIBQVVfeXFMTVZ4UnQtQ2xqZjVtNEVYalRYRkxfOWxRX09IUW5XRV9EUjhpdm9tckZHclp6bk5LRVZzN2luTjQyNE43MjNidnFobXc5SUF3aHVEclprSEM4QVFVX3NZS2M2QjRoT2J6aU5qRmlsV1FFa1BFcWRCS1otU3F2dVJwTWVNVzZ3SDVDczdvS1o2OUs3Ujg1MlBvVmQwOTdGSWVlZzV3?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Govt to award laptops to 100 top SSC, HSC scorers Mahdi",
-   "c": "Education",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzFqTkNCUUtxVGNSR0NYUmJSeGJabF9OUkg5ZHRxYVZxYjd4b0laNGVlLWNkRE9KczB5N21FekVjWl94WWZhcC03NmQ2YXRKZjg1V2pLcU9DYUtrbVhrWlBieHJ6T3E4a2lKaGZ1UWdlWkk3VVBIUkg2c0FLNm9WdVZ0ZThGUDEwZzhTdmV6NllNRWpMRWZaQ01VdTZ4dEFlZ1RJRFFIVTJYSUFNMmp1blhqVjhNeWhB0gHEAUFVX3lxTE16M1NJNUhyZ0FhVHY4NFV3aE9QS25FcHdEOThCNVhLTjl0dzdNUXlicXVQTzFuV0h5a0hGOFE5T00zanRNSFA2dTROV3pjekZVWHhlLW50eUpncUM1ZFFlUy1VYndCT09CMlN4WFRFSzBNZDJ6bVotUGZjcm00YUt6b21BOFB6b3dmQWtrSEI2Z3VGV2ZFbVczM3l0UW1hNVZnbEpxS3RvMEdqZjVpc3FqeGJvS2JpQ2lWZUtnZEY2REl0dmw?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "BCB announces women's squad for New Zealand whiteball tour",
-   "c": "Bangladesh Affairs",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYTRST2VTTnp0SnhkbGlSRGRjYkhpZVFjV1BhX2JCRkNySHdoU1R4ZVJQNllXOVlEcmNFV2VNLUpXdmlMYWVPLXBoaGtwMGh6Q29GMC1OMlBJZFlhWEl2SnBqbUVhbWdDelBZSVZRcGdzbFpiY2lnRl9BZUFCWnZBUWlkSXZnX2FQYXpHTjItalFNUUFWYW43eEZmMnZMcjZIQTRKVWVNNEVHeTdGdk45NlJqVWhoOWJv0gHEAUFVX3lxTE1vcG9pMTJPd2Q5UzVWejZkSXVwTUVTbWg1c2lJUTJ4amlMQ3M1V0I2Y0RnMDNaaTlqd1BjTnVSeE1nQVcySzhoQzhtUWtrN0ltUXRweUpGQV9leWtUdVN5ZENiYkdfbzFmbHRRZmZQakh1VUU2SkpfRWN6azh3WU94S1VlOTdWNGoydnpnVXI4Z2UyUWdrdnlCazh1dk1pNTFWMTNDUV96TklaRUdmZ01nUVhMOVR0bE1pcFFzaGczaUZXTVg?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Moscow wants to reverse the decline in bilateral trade",
-   "c": "Economy",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNDQzX0o3R0ZOOWtkcERhVlV0eWtIMjFBOUpMV3NSN19mY0ZXbGRIVEtINU9XeWRnbFBwQ2dDZ21LTDNMcUd2Um9jY2s1UkQ3RVRhM3Zrb25UUl94S1pTZ3lITnhKWC1sUW5CeElpMmM2NUI3cjN0VmxNOGxYSlI4SktfcTJYeGEzb3dtTWZycnlhVzVvdG42Y0lZQVhZV0ZfRzNpODZyeEw3Z3ZVZWZGbzFWeWN0VVh3T0530gHHAUFVX3lxTE5fQnc0ZTdFMUp2Z0xnVGdZSkhDWjVFQ2h5REg3eWN1dDdjRUEtV3N1Vmt0bmRlaTVGRVdBbEljU1dnVmFBVkYxMkJNc2tfS01pWGthcjQySDk2ZGNHV3RvUF9jT0RNYmRROVFtZld5a3Z2NTB2MkdBekRhWFVVempob09NdXFBM1ktN0Y4bUhITjY1UUV5ZnNCTjZ5RnJEc0hqSkRpTDR3Y3NpMnFEM1NiMFU5U0xHR0JnQkdibTZiaVlZZmZYOEU?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Russian drones target Kyiv, other Ukrainian cities amid warning of missile strikes",
-   "c": "International Affairs",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ3JLVkRjOW5XSkxYQTk5U05zaVgtM2lGUnhqc194YmphYTRVZWttWEd0TVBSamttcW9JTE81MjgwcWNwWC1HaG9UQWxJbEJ6amk4ek1FMzRIY19JQ25FNS1GU0VWeFI3Y2R1VkNZRFptRkx1aU9PWmYyczMxZlZncFZkTkxSNUhKM0U1c3Z4U29Oc1pkbGFOUDFpaXFxU0N0bzFFcVhOUlZuUkhMemxwLTZiOTk2TVIxRExfcnBHZ1BUclh6QUs2TVNXOVBXMERwandmWjh30gHiAUFVX3lxTE1vNHY5M19hckdHUWJ2cWY0aTlNdFgwUEZJVmk5emFodmgxZ1dQWFdacFQzSVRQblo2N0Rfcl9HQkRzcVV5T2pQd1FYTUpFZnZ5ME5NSDF6NWtlOS00Sy1sNXYtclFybFozRHdsN0pMdFhrampNbkhrQ2R0MWFNNGkxN29nUnBiOXkyMnFRTXlYM1J3ZnpVU2t4QVpMRHEwSndXbjFxRk5HQjlPZElyWUVWbXNlUkppc25Fcm5vSTBUZzJmUUpxaDY2dXVyNlVqbWFHa19kS2RuZ3l4UlhrbFhBbEE?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "CEC seeks peaceful elections, vows to end culture of violence",
-   "c": "Human Rights / Governance",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOE1YaWN4WER4Sld3TlVfMUp1a08zWUw3ZnRGdFk5Tk9xUV9HREh2MFNCdV9UZmwwMmdYd3VuaEN0eHc2eE5wZUtFd2dEc09wQUtwSHAtaG5SeVR4SXA1U3Y5SWV6Nm9zTzV4UE9qU1pma005V05iSk5sT0trWXYzaXdScUpoWkpaWHEzbTEzV2hDVnJJc3ZhNjRHb25NUWU0Sy14SVktTG42T3Job1RCMWVFSU05bUZKQkpucDMtS05LQkFTTmRaOTBn0gHWAUFVX3lxTE1aa3kxT1VvWHhnM1JKZlI4dDhUWXFKRkxWMktGWk0zS1pBbERDYXdtV0JUTUNnLUhia0drQzBVRmVGSlhreFpRX2JmbHZvLXdQQ2l0eWYzSV9QZmJKenhiNXRfWDh3U3p4cHBjTXNLSkxPS0J3cmNzbE9QVUZPTzdkYTJuMnBtdWk0NE0xSE12dTJEZkdsMWxXNnJ1bVpPelNaTnRWLWNtSEZ4V3RmckpDVmlPRDFrWGo5dUY4SUc0RERFV201SldYSDRNWnpzVVg5dnVGUVE?oc=5",
    "d": "02 Dec",
    "sc": 2
   },
@@ -283,42 +315,10 @@
    "sc": 2
   },
   {
-   "t": "নভেম্বরে এসেছে ২.৯৪ বিলিয়ন ডলারের রেমিট্যান্স",
-   "c": "Bangladesh Affairs",
-   "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY0Z0dnNaTHctQ3lhNW1YQUdhOHhLVm0tX0pWVVBFXzFUcGJ3WjlSOWgxYVdoZy0wWnRIVHhyUWR0RGNRRXJjZE53TzltdFV5YWU3bkdMa3pDcUJPTDFjVU9OM1FCZVhBYzgxRFJzcHRFM0F3RXhqcEV0T0EyUC1qS05MRlk?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "প্রযুক্তি ঝুঁকি মোকাবেলায় ব্যাংকগুলোর পর্ষদকে সক্রিয় হওয়ার নির্দেশ",
-   "c": "Science & Tech",
-   "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOW5SQXJlRmwzbEREZ01DQ1lJTGp2QXcwVUpHQTNPNXVWaGF1T095MHBDZjVNRVZCalV1YnJ0R1hxdkNOcWx0bnA0OGU0V3hwRXRjd25rX3F1THVXVzlVQ0dFM1ZzZEQ1dmVLd0YxN1ZtR293b0lMZEpRZENNZHYwYW9uRDE?oc=5",
-   "d": "02 Dec",
-   "sc": 2
-  },
-  {
-   "t": "‘৭১-এর যুদ্ধ দেখেনি, তবে ২০২৪ সালে স্বাধীনতা রক্ষায় অংশ নিয়েছে’",
+   "t": "India lawmakers vote to expand parliament, redraw constituencies",
    "c": "International Affairs",
-   "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YeHRXQnRYRVdGOGlOQ0Z1elhvdWtoSm12RVd5VXlBYlpMb0EtQXRvcDB5YWpxWVBuNVZZVTZsbDA0ZTlBZ3ctNjRnQnF5ellFWXd2V25iYVJNX2ZqVG1tVzVyNGZGWHVieEgtUXFIY3E?oc=5",
-   "d": "01 Dec",
-   "sc": 2
-  },
-  {
-   "t": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-   "c": "UN / Diplomacy",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-   "d": "01 Dec",
-   "sc": 2
-  },
-  {
-   "t": "আধুনিক শিক্ষা ও অনন্য সুযোগ-সুবিধায় পরিপূর্ণ বসুন্ধরা পাবলিক স্কুল অ্যান্ড কলেজ",
-   "c": "Education",
-   "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WdjNDbk1mZ1AxUW5rLXBGdEpRTDJyQVIxSVp5WGdHT3l4dW1kVzdJcy1SbkdMWmluSHFhbVE1LUpOSGhxakt5VTczMzctOWt5SnJLaFNZMlc1STN0eUkzR0FlYWFiMUM4dGtnaGNSYVpXcnc?oc=5",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3hxNE9yWTJPR3pnbS00TER3cHB5M1Rkd3hPNkhyTVU0UTUxalJHUmlPZDc2LWR5bkNObm9UbUhaN2R2Z2RkTy04alUyXzRrZVFpWGk5UkQyTFFvZlFENUtYWjBycTUzcXhPZlA4MUxJZ0VZMVZrVGZQVDdhRDdrMHFuY1Bmd3l0a09hckRWRWhDVlhfeEZWbGQ3eWhYN3ZBNXBid3JES2HSAagBQVVfeXFMUFN4cTRPclkyT0d6Z20tNExEd3BweTNUZHd4TzZIck1VNFE1MWpSR1JpT2Q3Ni1keW5DTm5vVG1IWjdkdmdkZE8tOGpVMl80a2VRaVhpOVJEMkxRb2ZRRDVLWFowcnE1M3F4T2ZQODFMSWdFWTFWa1RmUFQ3YUQ3azBxbmNQZnd5dGtPYXJEVkVoQ1ZYX3hGVmxkN3loWDd2QTVwYndyREth?oc=5",
    "d": "01 Dec",
    "sc": 2
   }
