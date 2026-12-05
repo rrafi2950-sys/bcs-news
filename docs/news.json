@@ -1,15 +1,7 @@
 {
  "updated": "2026-12-05",
- "generated_utc": "2026-12-04T21:04+00:00",
+ "generated_utc": "2026-12-05T08:07+00:00",
  "items": [
-  {
-   "t": "Rohingya refugees turn to vertical expansion amid space crunch",
-   "c": "Human Rights / Governance",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUEJhZ0t4bGhlZlR6bTZGWDdvRWdhZnhzQTdrLVhLdXBsUWVqWEVfVEl4dW96UTRrRHhlWFVKeE5jQ3RYWHBZTUpRYWNzb0E2QXJGZGxrTm9IWWxvYTNFNUUxLTN0R19OZDRNU3NZNVVvNXBkckowLWx0STFMSzhNS2NkS0RJRm9xZmw5SWYwMHVJSlZ2VjZCaTJURUVuWnlkdUYySzdCRlZOVHZPNGNyaHdpaVFpQndf?oc=5",
-   "d": "03 Dec",
-   "sc": 6
-  },
   {
    "t": "Constitutional reform report faces three key questions",
    "c": "Human Rights / Governance",
@@ -27,28 +19,12 @@
    "sc": 5
   },
   {
-   "t": "পত্রিকা: 'জুলাইয়ের পর শিক্ষাঙ্গনে সহিংসতা, বঞ্চনা নিয়ে জাতিসংঘের উদ্বেগ'",
-   "c": "UN / Diplomacy",
-   "s": "BBC Bangla",
-   "u": "https://www.bbc.com/bengali/articles/cq2d97z4denko?at_medium=RSS&at_campaign=rss",
-   "d": "04 Dec",
-   "sc": 5
-  },
-  {
-   "t": "Parliamentary committee targets December for recommendations on constitutional changes",
-   "c": "Human Rights / Governance",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLXZHS2w1a3ZzU3NobUFzd3hDVlpVQ1lhWDRHX2xxbnRKc2c4OFNORUp1YUtKVXFiRHdTM0w5TXZRekJiTGR1ekZoNmRPRmNNUDBTUVM3Q0Q2WHY0X0pSRzV1RHFhYVNQalVNNHFGazRVTHg4SEp3ZVRmUUV6bVpabFhmZEswd2lOaDFLR0h1OE41WXJGNmJlZTFjbURGNnZqVDVsMmo4aTBubmVaSXVCNlV5TUNveTdmd1ZYdGlLUkRpWEVyODN4N1BR?oc=5",
-   "d": "03 Dec",
-   "sc": 5
-  },
-  {
-   "t": "Gas crisis ripples across economy",
-   "c": "Economy",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcElBZUVSSEoyejVQXzNhSkZkcThoX3FIbDhVQWtReWMxQ2c4RDNhaDFGOWR1dE9uQTZXVGpRZjZ2S3NJeHNfQXo1VEk5YjJPVGdmd2o4RUkwZFY4cTltNC03YW9qbWtHV0FTVExyNk5Vdk16OW5XdHBjcGZzc0p0WS0tNmtNZnFFc1pNTjY4ZWlxdmR4Z2c?oc=5",
-   "d": "03 Dec",
-   "sc": 5
+   "t": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "c": "Science & Tech",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "d": "05 Dec",
+   "sc": 4
   },
   {
    "t": "প্রযুক্তি-বিজ্ঞানে শিক্ষার্থীদের ভবিষ্যৎ গড়ার কারিগর মো. হায়দার আলী | একজন শিক্ষক: প্রজন্মের কারিগর",
@@ -67,6 +43,14 @@
    "sc": 4
   },
   {
+   "t": "The three-year ‘window of opportunity’ | Bangladesh LDC Graduation 2029",
+   "c": "Bangladesh Affairs",
+   "s": "The Daily Star",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFM2Q0ZzcF91cUVTWWZ4MjRVLU1PM2RLRGxfZm54QzRPdFVybUNMekJnaG5lRHltbmhDOEg3Mnd5ZVFuSU5ldHNaV19jQWpfM0Z3ODFMWW1fY2RRUFJ6cnE5YUwtOFlrTlJsQ1g5TXVlbHZpSktyeGdMMzE4Q3Nubzk5dEtMRnRXY3Q5UHNUWXhiLWE4MVphNDJWYWJwWlpwM2hGeFBQTQ?oc=5",
+   "d": "05 Dec",
+   "sc": 3
+  },
+  {
    "t": "শিক্ষাসফর থেকে ফেরার পথে জগন্নাথ বিশ্ববিদ্যালয়ের শিক্ষার্থীর মৃত্যু",
    "c": "Education",
    "s": "প্রথম আলো",
@@ -79,14 +63,6 @@
    "c": "Bangladesh Affairs",
    "s": "কালের কণ্ঠ",
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mTkJtbFIyczJ1YTNUSzR5YW03TzFjOENzMHpxTDdYQklNeXdOc3o4RG54N2pYM09ZOExFQWxkSGx2RlpLRDJlRm5qVFpkaVdwdWpQWUUtS1BwQ1hMRGFpbHZDOElEWmNFS1VrUlUxX2E?oc=5",
-   "d": "05 Dec",
-   "sc": 3
-  },
-  {
-   "t": "Govt hopeful of achieving targeted 6.5pc GDP growth",
-   "c": "Economy",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUE1IWFJacXQzOTEwakV4ZzZiR1hIUVFUR3NIYjhzNHNmbF9VMDBONEI0aHJVemtoTi1xVWFoWnMtSjFkbkZmNlRsTU1HV2hLWXdxUG9vWWFjbWloaTNjYkpvYnViM0JKVl9tenVuZFBSUXV1UjZzUGRWMGwyUWhJdGFmOG1pR2hIMnFNT2c3ekVERGVrSzFWZQ?oc=5",
    "d": "05 Dec",
    "sc": 3
   },
@@ -147,14 +123,6 @@
    "sc": 3
   },
   {
-   "t": "Carney abandons 2030 climate target as his major projects bill advances",
-   "c": "Climate & Environment",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "d": "04 Dec",
-   "sc": 3
-  },
-  {
    "t": "Bankers' Selection Committee",
    "c": "Human Rights / Governance",
    "s": "TBS News",
@@ -187,12 +155,100 @@
    "sc": 3
   },
   {
+   "t": "Climate change makes record-breaking El Nino 6 times more likely: study",
+   "c": "Climate & Environment",
+   "s": "TBS News",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdWc1OEdhTU9XSldkem9Bd01DdGl5QklYaXhCV2xRbk1IMmkxX3RKNHE4X1Q2UmduM0IxVGhHNHNtVXdTYWp4MVhINktXbnpmMVVNY2w3MXNYaVFVcGxWVjBhOXpGYWRDWmpBaUdlMmpVeG16dVY0YU1OcmZscUM0ZG1qV2ZlV2wxVE05ZTlDbjc4WVY0aUpTSmx5elFwT2k3aDhvMjBZR2NhOG9YZFFSV1dYVUE3UEFh?oc=5",
+   "d": "02 Dec",
+   "sc": 3
+  },
+  {
    "t": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
    "c": "Climate & Environment",
    "s": "UN News",
    "u": "https://news.un.org/feed/view/en/story/2026/12/1168912",
    "d": "02 Dec",
    "sc": 3
+  },
+  {
+   "t": "Does an MP’s accountability end at the doors of parliament?",
+   "c": "Bangladesh Affairs",
+   "s": "The Daily Star",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPekFtYkVqdUlTMUFLelg1NUhRMGE0d3JZNVp5MFR1ZVNtbFBzQk1fWDlXRmNGM0wxdHUxOVZIVVY3aTNmUnpPLWpTNW9YQW1UZ3QxeXlUMjBveWJxSjQxNmpTYnhFOGZTbjgyZUpOeE5LZDZxb25WdUwzd3VRRVNndlcwanhzZnAwaURoVzIzc3FWVWNDS1QxQUFGWQ?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Meet the face behind a viral AI chatbot",
+   "c": "Science & Tech",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "How to carry forward the legacy of Liberation War",
+   "c": "International Affairs",
+   "s": "Financial Express",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1kyWUN4bHNSa1B3ZFlWMVN6LWE3S0tFX21zVktQdHNRNmJKUTVOQWNkcGtjRXZGVUxsQnRKYTBzdi04dXhzemw0TDNoSWIxOGpSS0pRM0M1SE1xZWJhVFRvYVZwVmJORC16N21KZjh1UVJxZmZBUVBiWWxYXzIzTlhjSlhrQmVGT05EWUtRMG9tZ3pxMXNNcGVjM20wVzE4?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "সামাজিক মাধ্যমে দিনে ৩ ঘণ্টার বেশি সক্রিয় থাকেন ৫৬ শতাংশ শিক্ষার্থী",
+   "c": "Education",
+   "s": "কালের কণ্ঠ",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaYTNtR2dmSEU2SFRFUHo1TElHRlg1NGRIQ19hYVYzQUNySmhEWjFFMU9tS3FYLUZOaEd3cURzRm9MM0w0aUlkdzBYSWZhbDZyNl84RHBLU2FHX1hlc0xfZUhEMDh3V0NHUlFTT00wdw?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "শিক্ষক ও শিক্ষা কর্মকর্তার সংকট নিরসন করুন",
+   "c": "Education",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pQnZ1RnFULXVoOWFFNVQ2TXdwbW1QTE5SelBKYXl4ejJ0ZlJ6Q0hXSmFwMVM0LXQyaXBVTlVrM0R2SnVNWTdBR0RlMmpaZ3lzeGVLY3FVOWVPazZ1dzVsX3dQMGRhd9IBc0FVX3lxTFBpS2h0U2JJb3QwZXJWXzg2dkxGYl9kRjZYbVQyOFRUOGhQY2VORlVmSzhyZS1VY0g0NTRJS0FyczFPU1BaVlNDQnRJUTktTkViTXNWUkQ2aXdSU01VV3U1ZTV1ZnBiS1RZbGtCU3ZkRVlUZkE?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "শিক্ষাসহ ৮ ধরনের ভিসায় অতিরিক্ত ফি আরোপ করল অস্ট্রেলিয়া",
+   "c": "Education",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE16UEt2Z002RXQxWmVJWmhKMHQwMXhYLWczTWFFN3RrWFQyRG9RU2J4TVZJQnJFc19FNzlKQXJJTU54OGJtcVRRYUhpczlIakd4VFJDakJNd2l5UUoteHRPb1N3UXlqeGF1aVlOYjU0Ym9HUdIBf0FVX3lxTE1VVkd1WHQ2RDgySUR2S0FETXY0dGdLTjhKelZPdWhNS1p5NjJWbnpUdkJjVHRQOWtPZWVXOEpkM05WbDZQWlRGOUN2bzFCeWlHckhRRUpyWUpiUmcwa0EtZmh6ZzQyY3dHYUg5M3hVVG9Ld0d1SDk5WDlEU09CaVE?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Warren Buffett made billions - here's what you can learn from his approach to money",
+   "c": "International Affairs",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "CHARTERED LIFE INSURANCE WINS ICMAB AWARD",
+   "c": "International Affairs",
+   "s": "Financial Express",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVHFnOElxUl85b29mRjRWWFgzR1Z1aXAwVG9XZHJiTjY5YnU2MVhHbURsTEhHNzVUblhrVVEzRm9TRzNLV3VNZzhBS3YzNWRZNk8zeUhDdDdJUWRTR0FaY0dUTXViUUQ3RmtwMVY5M2I2NWNLdnFNX2I5YkEzZk9XWklKZlFjWUhsVW9MdmpMVmhlSGRVZ2UwY01MTEpTR2YyMVBCeG4tc2k1Z9IBtgFBVV95cUxOV0t5eHRDbkVKeUR3V2MxRzFoaUYtN3hiemxNRm51dEhMSFJEM3V5MktSVzZNSFNiT2FLYkd2R3ZOZTRvdWh4bWlGZG00N2VYaW5RQkt2NmpQTUNSSkV1THpPMF9SWDRhOVZVM3o3QUVrT3FOR0tiM25pTE9IOWxHQkpzRjM0QTRnY0pGQmtSMExMTUpSSS1SdC1MSVJHZFhjNl9HZ19kQm9xSk52VmRCQlBfRHYtQQ?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "ইংরেজি শিক্ষার সঙ্গে ইসলামি শিক্ষার সমন্বয়ে শিক্ষাবিদদের অনন্য উদ্যোগ",
+   "c": "Education",
+   "s": "কালের কণ্ঠ",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HY1R3cUVfVmt1QUZEY0xESjN3UkYyNklsNllHT2VUTnZvRVZ5UHJ1ZU5paEZkY2xCMl8zb3ZILTJxMjFjUzBBakwxcnR1YWU4SGdPVlBVQVcySjJZTEpBcHY5eHR6c3BBa2NhaEdFb2NCMUU?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "ইউজিসির সঙ্গে সরাসরি আলোচনায় বসতে চান আন্দোলকারী শিক্ষার্থীরা",
+   "c": "Education",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sTmlfNmJXTnZ6SnRJYVROQmRGZ2FlQmVldkx5ODJMRWxIaGhDWG1tU0xGNmVUcGZvSjRWaDkwdklxM3dTSzRhaG1yVGxObENaTm1yR0pQbXp5dzZVODl4WTV2VjNXOVFk0gF2QVVfeXFMUEFpYU5jR1BqSl81S0pzZ2tmYm51dVhxS2ZrWENyV3hHWjhhN254eTcwOXFhZVRZSDluRG1nMUtFQWdhc3JjWHJlV2k0Z2ZKeVlUT0I0eWZxdktxcjAxdXNnS2FqcC1VSUN2bU1lREduRGFwMXhydw?oc=5",
+   "d": "05 Dec",
+   "sc": 2
   },
   {
    "t": "আইইউবিতে ও-লেভেল ও এ-লেভেলের ২৫৪ কৃতী শিক্ষার্থীকে সংবর্ধনা",
@@ -211,10 +267,18 @@
    "sc": 2
   },
   {
-   "t": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "c": "Science & Tech",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "t": "11party alliance to place electoral reform proposals before EC ahead of local polls",
+   "c": "Human Rights / Governance",
+   "s": "Financial Express",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV21ld2E2U1AxOFVJZWdoRmltWnd2Ykw4VTdSUmoxZ3NGWE1rN2daTHhnRGZ4VHhYU2pGSTh0OUt6UmZlQVRiSUdzcEpkUFN3LTlLRjNpbkFEb0xKQ1EtR0tPdGNBU20zWUVKN3lvMDkyVExmeUV0NzdMUllRWkQxbTQ0b2Q3NFdLNzJKUXVDT2hTSjBpd3JsSG5PQnVpNnBxbng4YTExdkoxOG93Nl9Rb1dhUE90SEF5SW8tUFVfUmhVYm9SVjR3bFQ5OFE0dkt6d1JZYnNBa2Q1UkJPVVRxRlNXTE5ZTGxfVlHSAfYBQVVfeXFMTktmU205QWRNYnhSZ0ZiWElyaElBTmhUX003VW5KYkNRcjcyNzJoeGQ3RWVnRW0tVzJZa3B2M0FNRnlHQy1lLWRDZGE3OVhDOFlUZ0dYRkZEbFJBWFMxYjNMTWlFSDZ3WUM2MGU1THlKU1d2VjVBZnRwMVlhR0JwaDVicmE2TUNoT1FpZHpwWG9FQXR5eVZfRExTWjg2Z1lNY09HZXg5RjY4Nk5LMjFqS3RIWENxcHV4aUdaeVc4WERJVThnbFhuTG51TzMwaENBQ2hGQzZSa0pvSVI5WUM1aDlWei1kdzg1RFJzYXZ1dmFqSTlVY1B3?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "BNP picks Sumon for Kishoreganj3 byelection",
+   "c": "Human Rights / Governance",
+   "s": "Financial Express",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmxqcFVidjcxbDJUOE1OaF8tTmxuaWNyM2R1YmQxTmRyVVFzLUJmdm9ZN1FwRTlNQTJFaWZVa0NpWHFEMFJ1M2VIN3BZMzFDNFBDbXFPYkc1LXBTQ1RxWFVhcXhFd1ZwM0ltRUpSOUprSXJaaEQ0bi10ME5EdnNVRW41b3VZU3ptdjBqY0pveGRuTlA3TTJtM1ZwYUZTNXlmNnVIZ0tzQlpmSERvWVRpTWpMZ0gtd9IBwgFBVV95cUxNWHJYd0xfaW96ZEliTk80MzcyNlRRM1IxZ05OY2xydzg2dXlpM3ZqZXRsT0ViSFRqd0ZYbzJ4ZjA3dmxycHREMzgyd0NFakp4OUVfd0FmdUpDV3pqeEMxTnBxRmc2ZGZPX2xaYzRqRjJPZjNxQUw5ajlwSDB1OEZYTGdpSEFCSUNaMWZMcGtTWlhpZjc3TXVDTG1DakUzU3VtZGJQZHBzVHdiNnJHdU9xUW82VjdCYXFRU1htblczWHd1dw?oc=5",
    "d": "05 Dec",
    "sc": 2
   },
@@ -227,10 +291,18 @@
    "sc": 2
   },
   {
-   "t": "দরিদ্র নারীদের স্বাবলম্বী হওয়ার সারথি বসুন্ধরা গ্রুপ",
+   "t": "UN says El Nino warming spell is strongest ever recorded",
+   "c": "UN / Diplomacy",
+   "s": "Financial Express",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEVQVUI2S1pTUUEzd2FDM3Ixb29zRDl5cUp5WnlETDFwOXNJaXVialNsWFBBUTl4cUphU2dvVjRXTU9QZEdxcTdwSHR6Wnl0X1IxWWlmalRmY0tKR3JGQm9VZXRGREFwRXpRRkgtNHg5TGtaSzBuRkxkVXdRSDFFd2FXMkJ1YzJWUF9wbmxjdXlWdkh6dXhiVDFVQlhYVHk0YXljdlFpcTBQTDJ5Mm5RYWdWdUzSAcABQVVfeXFMUHF0OVpJNmtaMnNxUl9mM0ZIYS1oOF9WQS1rdFhyVXcySjA1RnVDWXp4NTRYSURJT0h6VWhYblk0ZEtBTDNPOFA1ZW42Y1FxTGZndDhURjNudVFLSGpkWkxLRHFBLXpxa0U4UFhQUmg0b05YRzB3YlZtOEFvdkVxSHJyXzZoajQzZFN6SzRpZDRMV0ZqOTNlX2w0bnhXc0QxbVdwNG1HcklrR0V3RGc3ZWtGdUZsZEdDZ3ZvQ3JzYmE1?oc=5",
+   "d": "05 Dec",
+   "sc": 2
+  },
+  {
+   "t": "নারীদের কর্মসংস্থানের উদ্যোগটি অসাধারণ",
    "c": "Bangladesh Affairs",
    "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tQXdpNzlhVExlSU5DWVRIOU9hcWhBQ1pUenRXZHpBZDFNWjZ4QS1kWXRTdTctME1rSVdMcTNNNXVpTWZ1dE83dkVjcU1xSHJXaTFkOXZwRV9aVDdma2VURDZmRjlUZ1ZFa181cXBtUFdaVzlZTVVjNjhwUHE?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4dG5CWTRwSVpEZzFmQXE1eHVvalZ3MkNHanBJMjF4ZXdERGxfeWlDNVJkb2xXbElxMnprN0s1NGxrY2JmWTZuSFBNd1dPQjBOTWVmS3gxSlRwVUZteXFMdC1zRl9yOXgtamhiYjFGSzcwbEo1YllxaWFsa3M?oc=5",
    "d": "05 Dec",
    "sc": 2
   },
@@ -247,78 +319,6 @@
    "c": "Education",
    "s": "Dhaka Tribune",
    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGY5NmxxNzhRWjJ3WUt5enppQ3BkQWtHNUdmWGRiN0t0MkFnMUF0akZ2NElXNWZQWUhLNHBfd09nSmo4S3pXN3lReXFhb0lFbmlTVjRmZUVuenlhSHJiVDc4cmNOOV9jSlMwRHl6a2UwZXVpOEpkak1UUjBzQUR6SEh2THlKa25YYjBRQU1TTzlLM1RfbmZtSGZncVdKTkM0NXhKYmQ1UdIBrAFBVV95cUxQS3FhZFJINFVRazhZcno4aU15RzJqTmtGcGZGU01aSmtnR0hCdnloaUR1ZlhFRnZlNlgtMHg5bFVGTkI0VThsZEJFRlRyYkdqR1U5MElTTlR4RU5oNFROWDdLOS1zclNwU2ZKYzdPRWNvQUZCemhoLVVzd3JpOWNkOUtIS2tyNmt3cnVOd1dZT0Y0My14N1o5UTJ1VlhPXzR6X3pBRXpCdWlUVG52?oc=5",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "ইউপি-উপজেলা নির্বাচনে ‘ভুল করলে’ বরাদ্দ কেটে নেওয়ার হুমকি প্রতিমন্ত্রী শাহে আলমের",
-   "c": "Human Rights / Governance",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lMGVPTmNTNWdvS3VsQXhtWkpBdnktTzZiTzdNVUNkNWFXQ1E3R3Nsc3d5UU5RZzd5dGQ3alRlMkdiRnR0WGt0QmVZc01ubGpyQkNvR0ZTZUJ5cFZYQ2ZjRGEwZE4yWTZo0gF2QVVfeXFMTWYwVXhkdVV3Y1NOSGNjaFFFVy02QkdGZjlpaWY0Rm9oOVpKQ2pjSDIwcmJKSEZjNl9NQ281U25OclFNMHZCNlZ2LWpJclA0SnJVenJRb2hLZWlVVHFNcHFaRFJBTS13NTNBRVFzOXFWZk8wSW44QQ?oc=5",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "India says its role in Bangladesh's Liberation War is ‘documented history’",
-   "c": "International Affairs",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVTUwQ0FzcmYwbjNMY0cwR19DeUZKaUhUODFrRkhRbXJ0cVJvMGFSaFBSeDZYSV9ITXNmY09KU1ZYTno3Z2kyS3VkMExld2h3Ylg0N2JqLXNoVkZmUjRGeXp0QVdRUmxvWk1ueWtCWDlmSEZ0ZG52TUU0MGZmcVQ3UGtIbGcxaWdEMkwzd0tpZE81aHR6MUIwU3pGUS1LWHd6SVVWMjE5bUhVN1oxRk56TEZzUTBqeDBsWllKdXNRQkxzNFE4cDJ4dWVtMk5TZw?oc=5",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "বিএনপি অবশ্যই মুক্তিযুদ্ধের আদর্শে থাকবে : ফজলুর রহমান",
-   "c": "International Affairs",
-   "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11OExCVjN4cHVROVE1TzZqeHljOGhHT1hvdGVsNzJRSEJQUjFqcDk1M2lIWTFWM05LZENyR3V0MWFhWUFKbWNySjZlaFRhUGp4TlA5bEtPaWtZcTVvbU9NMUp6X1llSkNCUVZnTS15OVc?oc=5",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Man injured in crude bomb blast at Suhrawardy Udyan",
-   "c": "International Affairs",
-   "s": "Dhaka Tribune",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRlE5NVRnaGpWYy1ZVmVHYUJjUlNWRzE4eGwwOE1ESGYyS2pzakdGQUM0Vlp4WEF4YkZKYTd3OGVfLTVMQTVLcTE4XzFsa2s3dmlxRjB6WHdmSEFlTFAxb0NKc2kyUU1jbTM0OG0yZ2R6amI1eDdxNzlER2liZ0s1TXdmd050bGtxMVRLUVZvYVVSemk5d3BpTUZpbWkxU3PSAaQBQVVfeXFMUFlfei1MclNoYVVRRmNXenF1eEYwMl9FOUhoV0ctSG5oUktBc2g0QVhFZHJfa0NPMWdaVDRObjdpOFlDSHgxNTJvWXM3QWYwN2FaTWMxR28wcnJfVkpCdnNPcm1lWG9Nc084c0kxQ3BJSG5ucVZPRlRnZGpVRTFsRmNtaW44QVpuVjl0WWp6OTRDU0VGUGtHVUQ0RjBXUkk3SU9IcUM?oc=5",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "এআইয়ের কারণে তথ্যের নিরাপত্তাব্যবস্থা দ্রুত হালনাগাদের আহ্বান ৮ প্রযুক্তিপ্রতিষ্ঠানের",
-   "c": "Science & Tech",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yZ1N6Z1pLUDhRWHM0RDNmVU1saXl2TFdBSGtfMXZsclV3QWd0N2EzRGxxZmhqRjRyaFZFbWhlckRLY1FVNjVsOGJkS2RPc192T19WVHotQVJqS1hyMU1vQzM2NVVzVElvem5WUmZySWtjYll0ODIwX3dBM2XSAYoBQVVfeXFMT211cElfMi1jVVZndlI3anRrOWVZdW9HNF94OW9FTmY1Uy1tR2w0ZWNZRWpqRWJOd2laTEdGazh6TW9TeW1CY1JmOHo1SjA3SWVVc2daeDlyZDg0X1dZVWplSFdFaTV5MWhrRmtyLXVLemFZX1JTaE9oRkppbnVENDhQWHdYVnVMczNR?oc=5",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-   "c": "International Affairs",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
-   "c": "Climate & Environment",
-   "s": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168932",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Will UAE diplomat, accused of denying war crimes, be UN’s next boss?",
-   "c": "International Affairs",
-   "s": "Dhaka Tribune",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzNwZXgzcXFmTGZ2aGFsMW0wMHhFNzduYUpVUmF4OW4zbG5lQmktekV3UUxBdGRlVG9xOU90NHBMMUotMUhmaUZad0k0NGNxbi1wMnBzNmppaFhQVXJ1Yk00TURFa1pteFJKM29teHFucTc1ZTZ0RkdxaF94NS1EWGM4Z091aW1GQ3oxTzNsS3g4OGJaNmVNcGUzbTJqR0h6eFZiang0REXSAagBQVVfeXFMUG8zcGV4M3FxZkxmdmhhbDFtMDB4RTc3bmFKVVJheDluM2xuZUJpLXpFd1FMQXRkZVRvcTlPdDRwTDFKLTFIZmlGWndJNDRjcW4tcDJwczZqaWhYUFVydWJNNE1ERWtabXhSSjNvbXhxbnE3NWU2dEZHcWhfeDUtRFhjOGdPdWltRkN6MU8zbEt4ODhiWjZlTXBlM20yakdIenhWYmp4NERF?oc=5",
-   "d": "04 Dec",
-   "sc": 2
-  },
-  {
-   "t": "১০ কোটির বেশি প্রযুক্তিপণ্যে ব্যবহার হচ্ছে হুয়াওয়ের হারমনি অপারেটিং সিস্টেম",
-   "c": "Science & Tech",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3Wkl4aGFTZmVlMVdaOVBoLXVUVXhON0RSRVlBLU1kRmJNTGRFcWRMVGJlSDBQMG9NN3B0TTR0R2hnZXM2NGk2aUVXOTFXcnNvNjNXdlBIM0ktRkJQ0gFqQVVfeXFMTXFGekhlVlpyWF9CclRpYmx4a0tpV3VEbWF6bEpKaUhsaUdadDVaeHU1b29wbHNBaXA1MVZKSHpkOXdTOXYweTBLTkVQUGkyRHpiUldBdm82ZmUzdzJrcGxiUFNaNXIyNGxFUQ?oc=5",
    "d": "04 Dec",
    "sc": 2
   }
