@@ -1,15 +1,7 @@
 {
  "updated": "2026-12-09",
- "generated_utc": "2026-12-08T23:41+00:00",
+ "generated_utc": "2026-12-09T11:44+00:00",
  "items": [
-  {
-   "t": "2 UN councils to discuss Rohingya crisis the same day",
-   "c": "UN / Diplomacy",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVlV2ZHJSWGpfRkRpaVkzWlk1d2sxSXcxdmFRNkxpV05NdTJxR1lqNGF5T3FEam15LUFFQ283VkV2eWFnMWNFS2FkOWlKakUzeDNadXpwSm9oSU1hSjdYTElTR0VZb2lhbWN4SVpRbGJGSlRVRG4xVnRFQjZZVUg3MzZCdExfRm05cVJZQnJOd05YWlJhR1p6ZDcxTzIwYmhhS0l5RkY4LS1zcUhCc1ZOQVRkcXlNY0JuaWc?oc=5",
-   "d": "08 Dec",
-   "sc": 5
-  },
   {
    "t": "Aiming Higher initiative increases education opportunities for young refugees",
    "c": "Human Rights / Governance",
@@ -19,18 +11,26 @@
    "sc": 5
   },
   {
-   "t": "Intelligence warning prompts heightened alert in four Rohingya camps",
-   "c": "Human Rights / Governance",
-   "s": "Dhaka Tribune",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRTFSSWJSVkpqVEQ4dXVpS0ZYTWt4eXFjOXdYX184TU5Fc3hEMzRsdDJLVzk3RXZfbGFHSk1zcGJ2R1NpTTBoOE16Sml1Q2JDLW1OUXNHUEk2MnFlVnNVX3JXT0I3S1VrNTBKVkFKY0FrNjIzcmZWSmdmVUI2VGxXWm5SSVdRRUN3cDVRMFBtR0R2WmIxOVBZWl9wbzFYVktLZDdoYjQ3SXJyX25OTk4xU1dZSDFrUdIBtgFBVV95cUxPRTFSSWJSVkpqVEQ4dXVpS0ZYTWt4eXFjOXdYX184TU5Fc3hEMzRsdDJLVzk3RXZfbGFHSk1zcGJ2R1NpTTBoOE16Sml1Q2JDLW1OUXNHUEk2MnFlVnNVX3JXT0I3S1VrNTBKVkFKY0FrNjIzcmZWSmdmVUI2VGxXWm5SSVdRRUN3cDVRMFBtR0R2WmIxOVBZWl9wbzFYVktLZDdoYjQ3SXJyX25OTk4xU1dZSDFrUQ?oc=5",
-   "d": "07 Dec",
-   "sc": 5
+   "t": "রোকেয়া দেখিয়েছিলেন শিক্ষাতেই নারীর মুক্তি",
+   "c": "Education",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44bVpqWFZWVThrTFQ3NnZINWlNWk9CbE5HWlVHTnk0U0NwMXktSDJ0MWpseHlJb2lCV3NQaVBqMWZlOEFMX0FIUzkyc2lMLVcyUkJtZTNNMUVuUGNz0gFqQVVfeXFMUDhUYXFFWmY3YnJlLUh0a05OY3hIOW9GeDVyTDdUbXRYckVVa0MzUzVrRVJUS2RWX1NvcU1GcGNGekF3ZG5weENJNm93ZXlvV3p5SlJVTlJGQ1VsSWQ2Q3dVamV1Y0RzSWFuZw?oc=5",
+   "d": "09 Dec",
+   "sc": 4
   },
   {
    "t": "World on borrowed time with AI safety, Microsoft warns",
    "c": "Science & Tech",
    "s": "BBC World",
    "u": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "d": "08 Dec",
+   "sc": 4
+  },
+  {
+   "t": "Economists warn of debt distress, systemic crisis",
+   "c": "International Affairs",
+   "s": "Financial Express",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjJ4VTFycjhZcVRyUmZqLXZRcW1iT1U3YW80ZWgtWFZFY3VkMlZfeHNDMjVJanRYc05DSUhjY1NKcXNaVV9neVNzS1BlNkhvN1IxOExKekstY0Nub01mNHBrRlRkX0xsdDZ3eG9xdlFKR1c1VzhSaXozdHdTVVlsaVA1TXFLMXQ4YTJYT1ZYWldhVzRBdnc?oc=5",
    "d": "08 Dec",
    "sc": 4
   },
@@ -49,6 +49,22 @@
    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHlYcnhmVUQ2NmpWQjVST05LVllQSlJaVHg0dmZ3UXEzN1Q1aFZubTJBcl93YUF6ekN6YkdyandKLVhoUWhnenNkd3luVmU1ZGVPbUZtQ05RTTJtZDFWZ2JYZUJrb1pFbEcyaU9jZEVRZU1DdFp6U2s4ZEQtcmR6ak9RUlNGT3RLWEZYUFc5c3NHcmdSWDJYMDZlaW56cFVwMEVGV3h0RXBwTjZiR0pCRFFWaWoxMGFVZHpoMzVFbTJnWTF4Z203bW5GajVnUWlr0gHcAUFVX3lxTE11Y1VEZzRFSEdYdGNyd1BSSmFnNmFOUGpycFBBZjVDVWJJd3hEM2l0NHZNMGstZ1lubXdlVkpRTS1GY3ZyOHFpNm5rSk14Q0JGWXNXMWJ2VTJ4MkNpUlJ4WXRlaEk1ZGZFQzc0WThVb2xzSzdmR0xZcmJLbUU4bzFCVVAzWTBnQUVuNGtiM1dFdXVXY0RHYXhHQjNnZVRwTUx4bEdFQXRaSm1oQ3NHZlpEZUhLVWlTM3d3c2dWN2xzUXgwLWYteWRtcktlVXdQMFlJaFdHdnZ6d2E4U00?oc=5",
    "d": "08 Dec",
    "sc": 4
+  },
+  {
+   "t": "দ্বিতীয় বিশ্বযুদ্ধের পর প্রথমবারের মতো জার্মানির একটি রাজ্যের ক্ষমতায় কট্টর ডানপন্থীরা",
+   "c": "International Affairs",
+   "s": "BBC Bangla",
+   "u": "https://www.bbc.com/bengali/articles/c9ly4p6yyxd8o?at_medium=RSS&at_campaign=rss",
+   "d": "09 Dec",
+   "sc": 3
+  },
+  {
+   "t": "Trade deficit widens 36% as imports outpace exports",
+   "c": "Economy",
+   "s": "The Daily Star",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVItb0dibFMyUVVXdUw2d0wtVEFUR0xIY3BobVk2amNQeVpvSTdJTUtNREF2Y1I0SmpCamhVMkVqSUc3aURTVWNmRmo3SUNDLVhoWGJuVUh1eFZyN3Q4WW5Nc3A2TkFFd2Z5d1hrVWZINHQ5RU1NRXlmbG1CVEs0TnQwZlBiR1dLRGRCYjF0X3Y3UWV4aElYdlBmVHcxVlE?oc=5",
+   "d": "09 Dec",
+   "sc": 3
   },
   {
    "t": "মানবাধিকার কমিশন আইনের ১৯ ধারা কেন অসাংবিধানিক নয়, জানতে চেয়ে হাইকোর্টের রুল",
@@ -123,10 +139,10 @@
    "sc": 3
   },
   {
-   "t": "বেসামরিক আকাশসীমা ব্যবহারে সব রাষ্ট্রের নির্ধারিত নিয়ম মানা উচিত: জাতিসংঘ",
-   "c": "UN / Diplomacy",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50Sy1USHptYVpXOGN4SndJY3oweXhscnVCOU5NNHIzMWxxOFVGMEoxUVRFdHVPUDFoSDRzQmRldk5TTFpHM3VURnd6elBmeVZENXdhM0swSlZFUjdZ0gFqQVVfeXFMTS01cVMtYlRFUmpRYkJXWXltVk12MFJWaS1hLVV1cFVNS01EWVFfSDlUUFdnTjZZSEpvVl9kbHJ6eURoZUhPNVVMc1ZMWWx6VXJkQ1NBa2ZfUDRlZlF4aWVhaFdMWHlqQVNldw?oc=5",
+   "t": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
+   "c": "International Affairs",
+   "s": "Financial Express",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaUJxdTNiT1p2bVE5a0JHTTlSUmxHX1QzYnktQmpYdzFwS19oSFNXU01yaHQ2Rk5qOEFoZmxOTWRINzQ2c05jME5PdGdEN3hHY3FsRWdXNzJGZHMtcVQ2a1FCN1ZuM01XU3lZUGJUamxUaTNCQmR4bC1tQXZkQXN2STM0emYyVzhyQkE5b0pfNGNVMjRON1lXRG1PM3VVQWdWVXNvbGhRRGlKd0Q1ZlBGVXNveDNhRHYy?oc=5",
    "d": "08 Dec",
    "sc": 3
   },
@@ -163,14 +179,6 @@
    "sc": 3
   },
   {
-   "t": "Trade deficit widens 36% as imports outpace exports",
-   "c": "Economy",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRVItb0dibFMyUVVXdUw2d0wtVEFUR0xIY3BobVk2amNQeVpvSTdJTUtNREF2Y1I0SmpCamhVMkVqSUc3aURTVWNmRmo3SUNDLVhoWGJuVUh1eFZyN3Q4WW5Nc3A2TkFFd2Z5d1hrVWZINHQ5RU1NRXlmbG1CVEs0TnQwZlBiR1dLRGRCYjF0X3Y3UWV4aElYdlBmVHcxVlE?oc=5",
-   "d": "07 Dec",
-   "sc": 3
-  },
-  {
    "t": "Security Council LIVE: Updates on Iran’s nuclear programme",
    "c": "Science & Tech",
    "s": "UN News",
@@ -179,147 +187,139 @@
    "sc": 3
   },
   {
-   "t": "Private consumption may push GDP growth to 4.4pc in FY27",
-   "c": "Economy",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGxSd2p3X2JCREdYdEJ3eURfNkV6QU9NQWx5dVA4aWo4MEJJNlZ2aWhIejNrdlJDRXZ5UkNJVUpBd2pkN0xnanVEaWdQNG1xdV9Zc1JRdnozWGc5dUw2R1ZlXy1pRGZBU2dVUDZUUlFUeFpPWU90OW1VdU95Qk13V0FNcHJOalV2bGJLLVgwWC1IWDhqZzlETVg2LTNKT0k?oc=5",
-   "d": "07 Dec",
-   "sc": 3
-  },
-  {
-   "t": "GDP growth record 7.24pc, per capita income $1,602",
-   "c": "Economy",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHRtX2JaRmQyZGhNbnlTY1BhdndMNC1yUHBkbDFsRkliLXRUVC1xdkgybFBwdkNJRV9nbTNIN245c1IyaTc2M21oemFuRTJxcTBET0ZyZ25wSEt5aG5aM3dmMm9ISkVkVUgycnEwRE16VUVHUGp1TGhBVnBTOHBSSUZ3N1FURXY4blRxWXlfTDRqdVlpRG9ya3lUdDNzNTBFRlZlRTRMYnp0VExCLWprR3hOOUdXX0htN3BVeDBZTUZBZmpO?oc=5",
-   "d": "07 Dec",
-   "sc": 3
-  },
-  {
-   "t": "মোবাইলের পর্দা পেরিয়ে বইয়ের জগতে বসুন্ধরা পাবলিক স্কুল অ্যান্ড কলেজের শিক্ষার্থীরা",
-   "c": "Education",
-   "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBa3E0cG1RVVVpWG5CVmpFRkVzNjhWZEp3dTM1V1J0Q0ZFUjhkMWZsQmJnZEFWU1k3cEV1b1kxakwwNFJtbUM5Y0FuODhYS3hXMFAyNGF1MGhqTkl3enVSWm9qaDMtTnVyNEJUQTU0MDJpSWs?oc=5",
-   "d": "09 Dec",
-   "sc": 2
-  },
-  {
-   "t": "BSEC tightens blocktrade rules, halves circuit breaker range",
-   "c": "Economy",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUjRXbXNKbkhBaE4wT3ZtTTl5ZDhHTWxGWlRfc2RJZExzNndTbTVGTTdiQUJndXhvN3VudU9QM0ZJelJiTUU0MXRjY3haMVZfSEVSa20xc3FyM0JjYW94dU5SUGt5ZThJWk8tMUFVem9MU0UxYktsM3RKOEEwLWlPYjhqNGFmeVhtVVJzQlFNZGdnUjFuMTRMQTc1cXM2Q1R2U2pJZDBfTUZlSjd2eTNvd1FlcEgzTl9DNVRBNXFDZ19nSzJVM2tF0gHTAUFVX3lxTE1NZW94YkVkSDVZZUNyYWxuaS1tajNxRC1ORENPanRNQTljZXVhSUZsYklBMTBVTjlQdk5BUlM4OG9hSGlQWGF2QkNaeklJN3hNYWJTSWhTZkVzMmpQRUxsZDlPMEtpaUl3anl1OF9sU0RiWlJUbjI0ZTRUTGtQb0NJVXp4dTJKN2dwWWR0ZG5Ba1BVcXEtbnZKQWIxT3dhc3V6ajhNei16VDAxYVkzYVJaTjFZOGVMNXNoU0ZWNWwyQU96R05IdUpvbU43aG10VlpiZUk?oc=5",
-   "d": "09 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Far right takes power in German state for first time since World War Two",
-   "c": "International Affairs",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "What India stands to gain and lose from the Ganges treaty's expiry, and how Bangladesh can respond",
-   "c": "International Affairs",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQVVnODZrcDNZRWpqdThCck1Gb1VmaHREclZzczEya2tfb3FuYlZST04xWVpJUkNyNEUwVTJTWnN6U0hvMnhBSWxTY29oaURDUjFkQzUwRU80ZlphdE03d0NOTDNaM2d2dTB1VlhpV2ppTGowVE4tUlA5cS1fVG50ZzNYX1NGbnZ4NHlZOUhQaFpvRElidzFoZ2VkMHZOVHU1TFhIdTZzU3VzaVZ0dy1WS1hPTkJuOGdBWEJXSEVKZkJ2UDEtamtjM0M1VS1BWWJhdnpfWFBnTWlMa0sy?oc=5",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "কেএনএফের হামলা: জরুরিভিত্তিতে বৈঠক ডেকেছে সংসদীয় কমিটি",
-   "c": "Bangladesh Affairs",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wNko3ZXpLMm1kUDV0VVZ1Z2lUd3c5WlVJSlg0V2RTdzJweV8zcDEwRk5CWlJhX0pSWTZxbTV6TkVFcnJqOHNYaUV4WHNuOHd1UEZNWDFTMU81dk5x0gFqQVVfeXFMTWwxc1l3QUpfbmNuTm1jcEtVU0liaEZrNGNIbmp4T0FkeUFoWUlwWDY2WDNtaUszaXBRQTI1NU4xMHlYaUM0bDNFODJKRFhGaGwxYXhSdjVsb0l3V2lmZzJudmF5c3gyWDZFQQ?oc=5",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "বিসিএস কম্পিউটার সিটিতে শুরু হয়েছে প্রযুক্তির মেলা",
-   "c": "Science & Tech",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfWkRiT3NhTGZBOXNlcGFaS1lzVXhPZkZnb0xKSVNHLXN2NGhRMFp0TklPclZQX1hyajhrUXRBM0VnRkhib2F6VFRtTFFvZjQxSUpncmxGN3hIdDlk0gFqQVVfeXFMTi1hZG5PU204c0lETS04NVFiRFhucDVaU1FHS3IyUkNweTM0N0s0RUlSWjNhaVBBYW1XZTQ5LXZVQWRsOHVncHNEWWcyMDRfT19TeUhRaFBBS2daNFRjS01qR18xWGlwZDJHdw?oc=5",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "শিক্ষার্থীদের সাশ্রয়ী কেনাকাটা ও স্থানীয়দের জীবিকার ঠিকানা ‘জরিনা মার্কেট’",
-   "c": "Education",
-   "s": "কালের কণ্ঠ",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NWnpMYUhISDBjeTkzSUxJUVR1VDJBVFRoLVRvWVNGZWo2VTFDUEc2LXhGLUp3Ql9QTERpTVdYSnN1Y043aXRBS1V6aTJIUEtDUVJ1RmlhaFcyT1NhR2JlX2ZidVgtMzZiVC1hbXBfYw?oc=5",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
-   "c": "UN / Diplomacy",
-   "s": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168963",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
-   "c": "UN / Diplomacy",
-   "s": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1168955",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "শিক্ষার সুযোগ সম্প্রসারণে অগ্রগতি, এখন দক্ষতা অর্জনে সহায়তা নিশ্চিত করতে হবে",
-   "c": "Education",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5SVB2ZklBdUU5VzF6RkRTczFiNzdVeGZSQXFaanBET0M5ejZxNmUyZVphOGpmQk9ORC14QTIza2NHNW1yQ3NJaEc3RzdZbFdJNUpINDZER0RpX1nSAWhBVV95cUxQeTdsbWloVUFvbVA0aHJwdTk2SnBhdGtoaHE3Z0xXb1daNzU4aFJUTnJ0OXExdEQ2RGlXSFhvZ282blBqdW9NOGVnNzJZY3htclJTU3ZvdGJWMmlvdDdaS2laaVNIZG8xbQ?oc=5",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "'The Odyssey' breaks Critics Choice Awards record with 19 nominations",
-   "c": "International Affairs",
-   "s": "TBS News",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLW4tVVNaeWU3Mnl2T0hsMXJBZGdVNlBKSTMtSU5CTy1WeWo3WDFCRXhERWRRaDdheUhIOEU0aHViZjhJMmFNS3FWa3o5WnEzNXRfT3RGNS1CNXhnR3NUNnpwd3FHN0Z2M0twc2c4V0xjNTYyVVlrZTJWSkdWY3hjdjFBVFlWNHBVdFZ4N1IxWXBYbzlxdlBsYXF5Q2JGUQ?oc=5",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "‘ব্যক্তিগত মুহূর্ত’ দেখে ফেলেন কয়েকজন, ভয় দেখিয়ে নারীকে সংঘবদ্ধ ধর্ষণ, পরে মৃত্যু: পিবিআই",
-   "c": "Bangladesh Affairs",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwTlFESFFJTTFfVS1PNjIzX3dFa3oyVTFYNzZlQWVidUduT3A1MEhzWHFRVkRwcVdFMENERUF3am9CaXVjOU1DQkcxajl2dGVMWjJZZTNzNGJ6UWZUVzRQUEhmZEJObFRi0gF2QVVfeXFMUFk0cnl3TW1lRDd6bFhRYndHSGV5VGZYTWxPdmg1MjFiQjRpMEFLVDNaMjZTNHhiOC1heWFmTHVvZW1ZSWhGdTdzcmxYZEdOTEVxQmRweGFpRW10elZhUk5ZOGhSQl8zeXEwSnREaldTQnNiWWtRUQ?oc=5",
-   "d": "08 Dec",
-   "sc": 2
-  },
-  {
-   "t": "ভারতে বিমানের জ্বালানি খরচ ১৭ শতাংশ কমলেও টিকিটের দাম কি কমবে?",
+   "t": "জ্বালানি সংকট ও ফ্লু প্রাদুর্ভাবে ইরানজুড়ে সরকারি কার্যক্রম বন্ধ",
    "c": "Bangladesh Affairs",
    "s": "BBC Bangla",
-   "u": "https://www.bbc.com/bengali/articles/cqe87jkz868no?at_medium=RSS&at_campaign=rss",
-   "d": "08 Dec",
+   "u": "https://www.bbc.co.uk/bengali/live/ckz742gp4x4vt?at_medium=RSS&at_campaign=rss",
+   "d": "",
    "sc": 2
   },
   {
-   "t": "Taliban crackdown forces Afghan women into informal jobs",
-   "c": "Bangladesh Affairs",
+   "t": "মুক্তিযুদ্ধের এক বিস্মৃত সুহৃদ ম্যারিয়েটা প্রকোপ",
+   "c": "International Affairs",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40bzVWZTRJamNiWGVOQzA4M3R6RFBUb1cwZUtNT0FtQlFnVzJUeGZMR202UHQ1d2ltczdDMGo3eXA1ckZGSTVia0M3ZEwwNEdHcjVoY0NBMUpJTDFv0gFqQVVfeXFMUHRScjc1bUJvTnZscFlFc0VwNG01OXNOTEYxOTFUSl94dHl4bG1ZUFBtUnZwZmc3al9uQngtYWFPNVVETDFUWl84X1RVMFhqa2tJSTFUbk1PSkxxQURPSHhxMVdib3daR2txUQ?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Supreme leader warns of US-Israeli attempts ‘to sow discord’ among Iranians",
+   "c": "International Affairs",
    "s": "Dhaka Tribune",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFhyeUpTaTdvZVR3Z0RCamlZdUd0TGxmeFpfczNWMlZjUzh0Q3pnN09iY3FOX2pwUm9HUEE3RExzc3k1VDhmSGtCTDZsSnlCY0lkR0M0NGNGMXNCREM5LVRlSEVqZWFXMWlhV0tZZXdGVEkzMU8xQ3BpUTVJYlg2S1A2aV9FbG9hTkdTbzM1T3FiZVnSAZgBQVVfeXFMUGxXTzBwcldzZW9zYVk3OFZDYVpFM3prZHBrZ2tYYXFKdThnMVFTVzdsUGdRSW1kMEZiYklXajgzaTMyYTI0ZXpjSUpTeHJkU0dWVnVDblRVelA1cTZMQXhpVW41VUtvelJOdjBnZzhPZGtLVFVaNS0wRnk0YzljOHNiRk04M0tweS1rVllnYXY4dVdTOGM2OUI?oc=5",
-   "d": "08 Dec",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjM5NFVFMnA1Qmc1QV9iWmRyNGJ6QkRlVlAwZEZwWk91R2xuRW5NWFlNc21lOUxDTXl5U0NOanJoQ2QtMUVYLU1CeUhNNVlGam9BX3hNd2h5NlUzdmRMek1Hb0dHUFVqSlBxLS02bjJMTWxqamdlUUF4a2s2RVVRaWNCaUdMZ3g0dnZLU0ZxNTdHdTEtMVJSa0REazJGUHM3VXZMeFhNQTBwR19JeUHSAbMBQVVfeXFMT1lNa3RRR0tWb3RhM1YtZk1sbXdtWEdBWnVaUGduMEJLWFpPaFJiQ1BXemJ0dUlfbmQtam5wbUdULTFWWjZCdVUzNjJUNndDWjkwZzMwemF6a1hJakViTXV6cHR2T2NhTDZWZm4wNUNPN21pcW04NEJVZ1Uwdl9vTmdiY1J6ZW5iTHpCNmt3dDVoTFJPU3dha1FZRGU1ZVQyLWNPNHJiZl9tZDRqRUlXV29sWWM?oc=5",
+   "d": "09 Dec",
    "sc": 2
   },
   {
-   "t": "Energy transition in Bangladesh",
+   "t": "Diplomatic war",
+   "c": "International Affairs",
+   "s": "TBS News",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Zb2hwWmtQc2JTZnMta3hvVTk3U0pweF94TFoyNld3SW1yMXhjZDViRExpdThXclBxZ0x6WEc0OXJxbkhseE9RNmlXaUFJWkZ6TVRrRFFB?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+   "c": "International Affairs",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVZpWEd5S3lrTzVuek9rYjJsSEF4eTMzUEN5eHY5azVIYkVUcnhNanAydEUtVXl4OS1UemtVOUh5Q3lRWHp4SjdWRG9CVDcyZW5SV0xrZnZlU1dYeE1uZ1NNUjVldHYwa0ZLWlg1SXBqY0NNaU9UUUtxY0t6SFc2WHZYVHlIWHNrSXpwOGV5RVVlNGhibzRRNUFBSzQydUHSAaQBQVVfeXFMTjBBeW9OV3hHQUplRV9jdXBobnhJSC1ycUlLYjE5enpCQ2dPNTQyMF9kRlo2Snh2N2ZWbGJmcmZIaG40TURMTllmM21GLU5WSGxIUlhPNDQtQlZPVTJ5WGF0VjUyVFRfX24tV2prWmpUQTBaOEg4WnA0MU1TSkt1OVR3VF9LUVBYbkJLVndyX0lwNkI2MmRkOHU4d2tHTEdPbFR4Yzk?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "ফোর্বসের প্রভাবশালী ১০০ নারীর তালিকায় জাপানের প্রধানমন্ত্রী ও ভারতের অর্থমন্ত্রী, আর কারা আছেন",
    "c": "Bangladesh Affairs",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTTdGZTh5NGxQQ1VZd29DejdfWkUyUkhfcmpac1oyeGJZZUs0Z240eWpkZ3hMRTdhbUZHbTd3NGdmZnlnTktoUnVZWFZ0TXRuS21PYldTS3RyUjI3T2JTQU9qWFpUeGFrVTJob0M0LTJiU0VlNGl4dW5WMk1RZUtOcmRsd2xWdUR4WXA5QUk2eWpPTl9WV0cyQw?oc=5",
-   "d": "08 Dec",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qNkEtTDRqQ1hRM1JxVE1MNXFla1B6T3NENXhsMnp5RmIyMkJnSVhkTXhZWWJwNXMxOEZaTVFRY3lWc0hxZHlkbDcyVWtUdjdEbmdXckxR0gFjQVVfeXFMUHR6NXM1Yzl0MWdDdUFhOGhiV09FUktoTFNTRDZ2cTNSZlBFcUNqMEF3bkZQUEpJS0s4dXJjdlplWkYzV2h4a0hUSTdYdEozQXB2SERRUG12NnV1OHNkc3Y3X0xR?oc=5",
+   "d": "09 Dec",
    "sc": 2
   },
   {
-   "t": "Learning and using AI for economic prosperity",
-   "c": "Science & Tech",
+   "t": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+   "c": "International Affairs",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "First-phase UP election schedule to be announced Thursday: CEC",
+   "c": "Human Rights / Governance",
    "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZm5WN1czYzVPclZSRVJiYWZnWU9ZY0UyVlJVUXQxNlJfZ09KVC0yMjBmeDJoaUg1WGdFUkx2dG1hVlFBbjdrZ2Q3LXN0M3FhRjZXa29TUDdzQkpYWUxJdEpsYlJWOW9xaHZQbTZrMndhMmM1cHBHaVVNUGVNTm9WallmVlNpb3g0TElzaHI3SWl5QmxJQ0plQkNiNENNNUJRTWtfdWd0eWdoSFE?oc=5",
-   "d": "08 Dec",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd0Q5ckhXNmRpSDFxNmJIUlJMUmVUQ25fUktQaTM3V1VNUUFhcHFiZUV6aTFlUHV0TE1wcDdUVXBRQXZMdE1RdWw0Y05FS1JOdTVwWGhvVlptS29lQzM2eFBjaDZBQWQ4bE92dk9Bd3ZMclVaamVuTEtuSHl0Qi1ILUp5THBSN3ZTZG9GZzVUQVRobDNYUzZDVnFqUVF2eVpTSUhhS3NsLUc?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Budgetary expenditure jumps 30% in Q1",
+   "c": "Economy",
+   "s": "The Daily Star",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc1ppc2dzNk5sQ1NpRk80UmhsNVgxelMxb21MQ3Y2YmhzbWRWUVc5Rjg2Zl91LWt4b3dQRXp0TERTc0RkUGJmUWwzY2p0RHlUOXp4a0pYY293QlV3c3BnVHJpbjZGTDJKbU1VUlBXRUNxRF9qQUVranZPQUdSNzljU2NLVjRrV2MxMU55UlE3ZTJrSnlHNXo4?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "c": "Science & Tech",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "প্রথম ধাপের ইউপি নির্বাচনের তফসিল কাল: সিইসি",
+   "c": "Human Rights / Governance",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vRDc5eFpMdXdNYkJmd1Y1aHVfQjQxbW9iQzFGSlg4TVJFelBscVNjTzBhMk4wV1N2S1JsV3RJSlZCVlZ2eUZiVmpCZUVUaUpJNkYxcHRxNFdaQdIBZ0FVX3lxTE04WGYzMk11MUQ1MWNORDlncmJSRml6UGd5QkFuaU9WTndlU09ORmlVUTBybjI2YlJTOVJITXBUMmNlU19oMjhSSENWN3BENkZYUE84SnRYV0R0QzFPck41cHBYWFBwbUk?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "প্রযুক্তির সহায়তায় ৫৬০টি হারানো মোবাইল ফোন উদ্ধার করেছে এপিবিএন",
+   "c": "Science & Tech",
+   "s": "কালের কণ্ঠ",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1X0twODdEMHF6TVhEaGVyRm5NdFdTZ3JtNm9ZZ3U2V1VOQnI1U0ZjZzFEZmdsLVhxTmZablotMjBVYThoc1p3VWhvOFQ3dUxUcktYM0plNTZNRUpjYk5HNmlPa0xLMlRwNmEwNWV4WWw1MnRWVWhRcklXdzM?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "সৌদি আরবের সঙ্গে তাহলে যুক্তরাষ্ট্রের পরমাণু প্রযুক্তি বিনিময়ের পথ খুলে গেল",
+   "c": "Science & Tech",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94QllPNmM2eXVQUFNwS204UnNqbFcyWXIxZUc1aWx3SDhJajB1UTYtT2lOcVBpdVFiaDhrUEhuOXhhbHpNcVE4LXpEcGtaUXNSeG9jM24tc2JYbXPSAWhBVV95cUxNSVV1bkg1Tmc4MVBGRjgxTUJ1UWpqMGZkOURNVWNlMkIzMXVDcHlscVgtTkRabzBwSUtDeHZacHNBN2hhNjl0NWwybnZzMlZyUHJoLWhuTXVEblRCUnAzbktQaTZTLU5VUw?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "কলকাতায় ফেসবুক–পরিচয়ে ডেকে নিয়ে ‘দলবদ্ধ ধর্ষণ’, আরেক নারীকে যৌন নির্যাতনের সময় গ্রেপ্তার ৬",
+   "c": "Bangladesh Affairs",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJOXJjOGtuSmRrX0hKQWc2cnFqaWZsVWJ2ODA2ZlNQcGhmM0habU83bENNVFl0WXlRNzJwcDFGa3Jxc3gwQmZxci1lVERXR05YLVBCbHBfMS1WbVVUN2fSAWtBVV95cUxNT3FOSDZQVzN3TllxOUUtNVdJc0UzNGRYUy14SmFYNDBndC1TbEV4ejM5Tl9aOVRjR085dFljUjlEbTBpX1BhUFJhalYtRFdqVGxsNVR4R2NmSUJheE9BNlZLRzlxc2FUbmZWRQ?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "A format slipping away, warning signs mounting",
+   "c": "International Affairs",
+   "s": "The Daily Star",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYW5kbGNJQkphVWhhcUFMcV9QWnlKY0gtby1lX0lIYTRYeU1tcTdlSTFOdlRESGRHUEtuZm1pUHVsTkJISUtZdkUxX1hhRVlMYjFKMW41VnNYWGRjZmwySWhSU1ZaeVlDQ1VCNnRtUzFIM25jMDZaZEg3dS04M0cxWURXV2J5NkVLd2M1dThicUM0bGtWNk9vN0Q0bXdUNkJDckE?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "৯ কোটি বাজেটে আয় ৬ হাজার ৪শ কোটি টাকা, সাফল্যের পেছনের গল্প কী",
+   "c": "Economy",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DV0Y2OTY1elNSZkYzQWdobE41WllnQWxDNXFxVHlUa3dyZEFMbS1VS0dtN28ySFJfVktWLVpESG5GaW5XNzE1cDhTekw3TUd5QzJrMWFiUGZqMjJockpxQXA3QWlJRE9VZ3REQjNB0gF7QVVfeXFMTU9vNUZDeDJEOUtIZ2I0ZjQ3bWtZMVhWaXdURVZaRllPUnNZTGtwWUZCUU5DaEs5bFd1UVNXRkRtRC1QZDFTZXkwdDhEQnk5Y3dsVHE5ckJQUWpoSW93YWVNR2RTYnZCZVJJNy11WERYNi1SaGVidHJVcHRZ?oc=5",
+   "d": "09 Dec",
+   "sc": 2
+  },
+  {
+   "t": "'Tax the rich': NY's leftist Mayor Mamdani seeks $8 bn tax hike",
+   "c": "Economy",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUFBjb3dXSEh4MG5mVFJKWHc4bEdzc3FPM3Q4bWFrLUt1b3A4YXItZm1uSmdYT2pBelE1a05pZkFpR2ZWakUzWTZqc21pbkVqeDM5dFh2ZWdDS2M4c0NyOGp2NENSbVA2QzJicUMwMHhiMHFQMXNVSzkzM0YtZ0RmejRmU2NHZHdubzZMUVZlc3FUb3lVUlM5cUFIRm85SXlCT0dV0gGoAUFVX3lxTE5ORjd1cWVtN2E0TVlvdE9pekZueDNmTlR6ZHFlVzJabTZOZ0h6VDhINC1Va09MVExta3F4RGt4LVMteW1HbUFoUWJRT1hNS2JscHdJVTVLcnVFS1NHMV9pRWlZQ2NHR3o4VDVoZmJNNWNHNTlBaGcxazR1SUlzdXdnNXF6RlM4OG1rV1BUc0J4bUs2UjBBQ3ZBYnNZRV9ubTM1MEpPdVVubA?oc=5",
+   "d": "09 Dec",
    "sc": 2
   }
  ]
