@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22",
- "generated_utc": "2026-12-22T06:52+00:00",
+ "updated": "2026-12-23",
+ "generated_utc": "2026-12-22T19:32+00:00",
  "items": [
   {
    "t": "SOLARIC founder receives CIP (NRB) Award",
@@ -11,18 +11,34 @@
    "sc": 4
   },
   {
-   "t": "এমবিবিএস-বিডিএসে ভর্তি পরীক্ষার ফল প্রকাশ, পাস ৪৭.৩ শতাংশ, উত্তীর্ণ বেশি নারী শিক্ষার্থী",
-   "c": "Education",
+   "t": "সংসদ নির্বাচনে কত ভোট পেয়েছিলেন মাহি",
+   "c": "Human Rights / Governance",
    "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFY0NPYno4QlRkMTlad2tyMmllaHpsSFBxM0UwS0hucDdhTlNfOHVlMzhPN3JQQ1lIMFNWdXlvV3pMRURNRjFQMTFpcUsxUm5XbXFPbXRhOXR4MlkyMVM1emdfTEhJc3lFRi0w0gF4QVVfeXFMUGRwY2YtWVhEajVYVXYtZW85Szk3S3dwaTQ2X1ZhREM1U0FmakgtOHI3UUxqdUVyS3Y4MXo5QU85Uk5pN0FhYU5HRHd2a2p1UHJldG5CWXp4b1J3cEZPWVotNTB1d1BtTEZCTGpZbDc4S0pacnE1bnZa?oc=5",
-   "d": "20 Dec",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5MTk0QWM5QjEzMlRpQWVLamZrQ0pYQ3ZhUERuX0Y2OExfOTVnUEo2OUo5R2dydEptdVVzeE83OFJIamJIVE9nUkdoaVRNT2pjSm02SjBGMElNUnduWWFfZFg4QzJPZ2tFTzF4bkRBSdIBfEFVX3lxTE4xLTluRm9FM0JENUZ6cUs1UEEwZldZYW03YW83V2NQRkdKc3N2OUctdlFZMkFWaU5kUXVDV2RiVnFpMTJEYTk1LVliVDY5WV9jRDAxdmQ3ek5Db0NaczQ4WC1VUklBbjU1eDBOUUlxM3laNG44Vm94SDVZcVY?oc=5",
+   "d": "21 Dec",
    "sc": 4
   },
   {
-   "t": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "t": "China and EU criticise US move to restrict AI chip exports",
    "c": "Science & Tech",
    "s": "BBC World",
    "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "d": "22 Dec",
+   "sc": 3
+  },
+  {
+   "t": "মানবাধিকারকর্মী ইয়েন ইয়েনকে নেপালে যেতে বাধা, আটকে দেওয়া হলো বিমানবন্দরে",
+   "c": "Human Rights / Governance",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TV3pJNE11eDFPRFlnMzh4c0pBT3hSRzZyLTZCdTExUXJfWElzZldLZkphUEhQRzdfWFA0NXRoNVk5NHVsVlVvTEpXZXpSc1VOZWNCR3RGVVJlYmFQ0gFqQVVfeXFMTlNDazVkajdPdmNGNElCZjJGZHc2YjhmNGFNbzNXLThxR1F4MkQ3SHFhZi1OaUVuSHNfV0psd3ltdlJ1VU1LdXQyTVhDTWdXdDg1WFc0YXN1bXFRb3hJbHI1V29ZcHlsTXR3QQ?oc=5",
+   "d": "22 Dec",
+   "sc": 3
+  },
+  {
+   "t": "১ লাখ শিক্ষার্থীর দক্ষতা বাড়াতে গ্রামীণফোন একাডেমি ও জাতীয় বিশ্ববিদ্যালয়ের উদ্যোগ",
+   "c": "Education",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZUUppTXhoTFdNYWIwcFd4eVJ5RXJTVlFQWkxlcjl2SnRPQXVQNmhQY2hMcDdZdENwNldEUFhNM1hacXBhQ1c5VWdWVUFmVkRFdXdWSFJERlpMNzBy0gFqQVVfeXFMUGpGTFh2VEM0VS0yQUFuYURlRWRsdTRqQk9LMnZ4TUNyTW9PR1BYa1pscXFrOWh2NmZYNmw1VEhaaTVodjFGaTEzeXJFbXBlSmdZR3phV1lUSk9XVkNSWmkyUDVvQzJqV0FPZw?oc=5",
    "d": "22 Dec",
    "sc": 3
   },
@@ -31,6 +47,14 @@
    "c": "Economy",
    "s": "Financial Express",
    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSXkyRkxzcWlMNldmdGZFb1gxbmdJaFVPaVRPLXJjVjVBdVdQZnJyUjBuX3RMeWRDQ21TcGFSWFo0bVQtUWsxd3dTUEVZOHF6U1FhNEphbUlVOEdGbzJwUzVEaWNUcFM2akdObFhtbWc3NTItS29BTXo3ZlloUVhWMHBYdk1RTDVoNVlFMWxqWFdWZ3FaazFReFBDV2Ria3J0bldMaTIwX3F1bzZzTXp0Nkc1TjFkcWRyLXJCSFhhU3UtdXPSAc8BQVVfeXFMTXlMWnQzeXBOTzlSOXFXWTZhUG0xNHRhUzFlRVFWZ2E4ZnVPVmlUV1p2WW80SlZ6bnVxU3BBUUNuam1PU1h3VjdHQUkyb0M5bjlZQXVobEtNdHFEZVBUMWl6Tjd6aUphUXlTUWV1UHVod1FSdmZMbDJ0V3MwUnJpRUdzeFV0bG9WQWFIcWZCTXVISHh4bVFCTlFmSFJNdEFqQWRpUW44UXl1dmtqSC1IbmIxNG82YW54dlZ3bW1lSUYtTFFfRDNfSzRmTGpiSE5j?oc=5",
+   "d": "22 Dec",
+   "sc": 3
+  },
+  {
+   "t": "ক্যাথরিন পোলার্ডকে জাতিসংঘের অন্তর্বর্তী মহাসচিব নিয়োগের সুপারিশ নিরাপত্তা পরিষদের",
+   "c": "UN / Diplomacy",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11RFphNGpnQmlDaHlFMjd0NGE5T3ZwN1E3OFlNZmpQNl85dnJPN2RCYWoxZ2JVcGppcUJWczRnMFlodVlZU0FZRGxGLXEyWXhDRldZM0pB0gFjQVVfeXFMTXQzRU1Kblk0ZnFhMDRNQ21PU0lnQ2lhT2cwZUJUM0JjQ0E3b3ZTXzE5cUtWRjR2eUs4VVJXRWh5U05kWEY1WmlXNHA2alcxYzJtWU9DRXh6bDlEYkttQUY5RU1v?oc=5",
    "d": "22 Dec",
    "sc": 3
   },
@@ -75,43 +99,11 @@
    "sc": 3
   },
   {
-   "t": "রোহিঙ্গাদের নিরাপদ প্রত্যাবাসনই চূড়ান্ত সমাধান: স্বরাষ্ট্রমন্ত্রী",
-   "c": "Human Rights / Governance",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jVTZ2Ump2eDh4WXl3aUhHRmVuc0swTU9KRUZ3bm9lWGstdGZ2TTZWcy01a19ja2h6c2pQcXpib3NwOEVHSWZGQ0RUWVJSOXJ4d0VlRTh3R29vMkkzY0xodVlEMlbSAXJBVV95cUxNZHFJZDMtU0hUYklfbERwYnpzLUFsdkRUMmJhZTNCVm9McTF0ejhfRVdaRnlEWUp2RndNX3VTYXR1LUMyRDB1d19OQlB4N3ZLc0JxTVRjZkk1eDV2NVotYV9idzJfWVZUSm9ZbHBaOTg2N3c?oc=5",
-   "d": "21 Dec",
-   "sc": 3
-  },
-  {
-   "t": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-   "c": "International Affairs",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
-   "d": "21 Dec",
-   "sc": 3
-  },
-  {
    "t": "AGRANI BANK WINS 'CIP (NRB) AWARD 2027'",
    "c": "Economy",
    "s": "Financial Express",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNl9Za1VyUmgxXzA4Y0VpQXVRc3BRbnNLbnhwV2VWMWtyd2ZsSHU4cU11T29Sem9UMFA3b1drMjFPVkVIVmVXd3N3bjlZWnVXY05ab0ZicEplLW8xbV9CYmdBYklYT19Pd0VhSzFEVDgzVTg2YmVzZG15UVZ6SnFtdGF0cWl3dElZYUVueW9MdkRGWUZHSXlXZ3BFaXRPdTh0ZzU5VTRB0gGyAUFVX3lxTE5uR1FpRF8wMTYySEd1RThWNnNJeDFWbTFUNjh1cFFkOGlnUmpoTHlKSkxxYlNmRFRmenpaVVBzWEp2MUpRWFVqZkJONDg2N2x4Nl9XejFZUW9CTGJ4X3ZiRTZJSmtnX1NrUjRHeVl5LWlxMGx4a0ZpLTNXR1M2SUtMcW5yUDhFcy1ONEdNUU1FbnI5b1VsbndSOFJFOGJ5TzdFUWw2MGtWRmlOblpkTklvTWc?oc=5",
    "d": "21 Dec",
-   "sc": 3
-  },
-  {
-   "t": "BRAC BANK WINS FIVE AWARDS AT VISA LEADERSHIP CONCLAVE",
-   "c": "Economy",
-   "s": "Financial Express",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNakl6WlpyY1NjYldzVU5TVlV4cHhNaUNoR1JhT2xnalRsVGlfclZBeDNudkQ4OHJCdGdrcnlxd0JUQV9JSFF0QW9ZZVphNDJjTVlpWGR4dDVxRWdZQlZpTHM0SmpEaFg4N0tYX1JDX1l1d1lqZm1zalRSTjhsX2JLOHNodDlpQndBOThJczFTMTRGb0FoZVFxYk5iRTFsVjEwbVZJSV9PS1JMSjA4MFZ2WVpGRVp4LU9jUHVNeS1YQdIBywFBVV95cUxOMkJFdVVwd25lNU5US1hwc2prMThEb2lvM2dsNFp0SGJudzZwaWp5eVQtZTlRX3B3elZMZU80UEVvMjhnVmJkZ25OWjFsTmxiTmRSZnlRa29IMHFkXzdaV2JKNVR6Qjc1R1g1XzI5YVdCYm1aZkhHekU5MFkyaGJfYWs2MFJPdnVKWTQ0Mkd2SGcyUl9XU1BHVDNlLU9xXzlsc2JjRlZLc3U3NFRVaVJOMmRzRW5EWFA5V3Q0amh0YzFoVTBFajk1NDFTWQ?oc=5",
-   "d": "21 Dec",
-   "sc": 3
-  },
-  {
-   "t": "Banks go offline following cyberattack warning",
-   "c": "Economy",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXoxeUJqTHUzWDN1WnhfM1lBeFl2bDFZMFNkbmR1M1JZTlNDZ2x6YlZiVFhLbmxYQkptREVHMzQ1dnRPSWhnTGVPbEgxYUdVSTI2azZMMy1YQUQxRjJFNTFwU1VISnRiVTBfTHFDR1R3dzV5VW96ZkNQQm1vdFM4dTV4Wm9oSlE5YWN3UW82UUE?oc=5",
-   "d": "20 Dec",
    "sc": 3
   },
   {
@@ -123,6 +115,30 @@
    "sc": 3
   },
   {
+   "t": "কালের কণ্ঠের প্রতিবেদনের পর অদম্য নারী পুরস্কার পেলেন কবিতা দত্ত",
+   "c": "Bangladesh Affairs",
+   "s": "কালের কণ্ঠ",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmcGVuY3lZSzJWenNrR0I0ZkhqSTRqS282Y3l0bVlLZDlfczR0VFdVYzZQVElmUGZOLXczeDM2dDVWUHJGOHF5aDVWek9qWDhqZkNqb3hrOUpoUnBMaWY3aFFPc2dvSXJoZWpfYkdTbw?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Houthis and Yemen government trade blame after strike kills 17",
+   "c": "Economy",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "c": "International Affairs",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
    "t": "Shrinking shingara: The inflation official data fails to capture",
    "c": "Economy",
    "s": "TBS News",
@@ -131,10 +147,82 @@
    "sc": 2
   },
   {
-   "t": "OpenAI offers some partners advanced AI models unavailable to public",
+   "t": "মেধা বিকাশে শিক্ষার্থীদের পর্যাপ্ত সুযোগ ও অনুকূল পরিবেশ নিশ্চিত করতে হবে",
+   "c": "Climate & Environment",
+   "s": "কালের কণ্ঠ",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CNERGVEstU2FYOHgtM2tPQUVES2haeUlESUl6SlJHNDR2c09hdGNsRVFqUGxTa3hXVGE2MXFkT1BIMjVmWWdpdjl5Uk1EME1Ld1VTcEt4LTlacGxpSmlEeFE3LXgyZjdpZmhTU1p2NA?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "‘এই স্বপ্ন নিয়ে তো একাত্তরে যুদ্ধ করিনি’, চিকিৎসাব্যবস্থা নিয়ে ক্ষুব্ধ সোহেল রানা",
+   "c": "International Affairs",
+   "s": "কালের কণ্ঠ",
+   "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ybkJETDRaMzVtQV9oN0ItZEhSNC05bWVNNWhMWjdsN250dTBnYi1nMTVjTWloNFRmVFlPUlZhT0YwSUNCR2dzVG80U1FuZmZBcWQ1Wg?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "Attack on Prothom Alo and The Daily Star: 'A year on, there has been no real progress towards justice'",
+   "c": "International Affairs",
+   "s": "TBS News",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVBKZkZmN0UwZzFlcmd1UldYOWFlNjZCUGNQbF85ZFZ6akdIQWtUVnBBN3ZQSlAyZTBLSlBPMzhrN2VFY242YjRaV1EyUEpDV0pjZVJ3TUFMdXVOc1FIQkl6VE1Camx2V3hhaW9NUmFRaG5rUk85WXhJaFVmWXF2d3hmODZVSERGbUFlOGFEZU16V0hCUWVKd2xVXzFSOVU5SnhuVWhQRWlGSHprelBGa0gxcXlDSHJFMzhEVENR?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "কারিগরি ও মাদ্রাসা শিক্ষা বিভাগের লিখিত পরীক্ষার সময়সূচি প্রকাশ",
+   "c": "Education",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRT3RiWGZOS0t2UEJVTnRuV2c4UjM1cTlhY050bk5yb3gyV1VpNU40VGNJZDA3NU9VY3F4bTdkXzFiZXdmY0hPREdQMDBQWDFFdXdlSC1USFlfdTlPa1FJdnVzVUNYTnfSAXRBVV95cUxQaktLZ05UUWhORkszejg1c1hWNjVuSW1ZVXl0NW44YlQ2QnZhdU84SEhOeHhPLXFVajQ2QThPb2FkTnNSaWNXVkd4dmtFRENyajRGaU9Fb3hXM2RYc0xfbGM1LVdtdmJaeWluaUNfS05pZzdvYQ?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "c": "Economy",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "পিএসসি স্বল্প সময়ে শিক্ষক নিয়োগ দিতে না পারলে মন্ত্রণালয় নেবে উদ্যোগ: শিক্ষামন্ত্রী",
+   "c": "Education",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lOTlqRjl0dnFvMFdiajdtZktLN2RycTgwSzd4MEhaVy03YU9YbS1WNWQxWWRZcnZSR1RNODJfTWxBSDhQME15MDVrTkhRWTVTNDhxNkNjZzlUVTDSAWhBVV95cUxPYmRCbFZTRVE2eWlrV19abDRKNnJiaHdWeU80NkZuV2E5SnFjQ3JFaVQ0cFJjLTJYcl8zdEVyOF85THpoSUQ2dzgwd3kzNkRMOE1UbEp1TDdQTzA0dTlnU3I2ZHVQdV90Ug?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "OpenAI launches Voyager, an AI program for select partners",
+   "c": "Science & Tech",
+   "s": "The Daily Star",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWxuLUstNjhQTzFSb0tBeGRIcklXRWNUMGdfNUcwcGsxT1ZfZFFBZ3ZJYnJhT0dHZVpQTC16V3k1aHM5OURXbjFfdDFuTnJkejE3a3hPeWVZTWpGMzBJOGIwUzliemFiTlFQV0RPY2QzZGJndU1YOWtUNXZjb2Z4RWpLbnZHdFJDNC1nTXNIV1BZX3pkVkhBRjFDUGlfdERtZXBSN0Q5c2lWUktV?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "High vegetable prices squeeze household budgets in Dhaka",
+   "c": "Economy",
+   "s": "Dhaka Tribune",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQWx1MF9VenlmNU9HUjVHU0MyZVZxUHlqS1R1bFYxSllhWmZNV3U0VFBXLWVlWjJnSHJKZ1ZoMG9JYkpZc0tKUEdwSDg0YUZUNFRJVjE2Z2hhbUZ5SWNDc0o3cDM2ZnUtLVNjZzFBWHNZWFN6ZGNvNkxSVUEyMlRGXy1fcG1BSHNKa1phZjhZaElZM2w1QU10aFl4aC1kUdIBowFBVV95cUxQUmlCVlphY1lfdUduUFZINW15TkhOME5IQUhwWE5wY3Zra0RPdWl3bXhLZDk2T1RqWHA0R21na0c4YWZLTGpDMGd4SFFMUDlnRmtaYW5WUkRJd05ndzVGX0Y1OERGeVhHY0FoUG1KdlQ5cFpBRHdCTVFoYWlOUy1kZXpGdEZuMDBHemhYVzhtQlJHVzVvenFjTF9JQS1FMkFXeHdz?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "A guide to understanding AI jargon, from alignment to hallucinations",
    "c": "Science & Tech",
    "s": "Dhaka Tribune",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa01NNjlDY09ES0dxaWhPUlVtMHJueFZQb254SjZONUhoUFdod3VtT0VFVm5hZnprSHJxdVNRbjJ6N1VvTHNsZ2k4enZ3SG11TlVUcHJHZFdyeUNybkJEUjBsS2lEQk1obTFRTkEyXzNvZFBBamZ0T1E3QjA5aTYzM3hNYUY4OTN6VWgwNFVsdXRnZ9IBlwFBVV95cUxQcjZNdll4aWhlTXJSeWFZa2wzTFA2Y2syV05mQjMxLTFkQmRxYXVuZmtMODhqTENrNjhsUnp3T2lVX0k2LWhQUzFWWFliRUpHbk0yR21PNThiMko0OE5OYnprUDR1TllGN0tkczdfMlZ1Q1VnNGRsSF9kVzNxRVBRVXlyMnZadEp4WGRFRmVVOU9rNTBwV2hF?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRnlkdkNuNVJKLW03YWVaRkZMVmZhekNMQVp3eDI2OE5QUWNKX2lRREU1T0J5TGtlTHFBVEtFdGdnZG5ZLS1lR2wzZ2VNVGVXS2dFMDNrcEN2bVo2SWxBWHExR0dGa3BJdnRiS1JPWndhWk1KUGc2dkYzSjdkWkJpc1pCU255YXFMUTdCYXE5dktMUHhGcTFpQXpId0tjb0xJOE5XSjlYVTV2TTlfbUswVFY0RnVhUkZPU01sOWpzbXZ6U3locVHSAcsBQVVfeXFMTU1COUpuNUJES0QxYnBzNy1LVHRDY1FDbG9aODRkcFJELXliVlJRS3VwSkZObFNjLTBZYXQ5b2dqT3RJR0tOZk44QWc0c2stQTR4WWI2MXJfRUkzbXlPNVRZaU1QZVVnUGtZeXlOSFRVM2lDc2VkbTZQbHdlUjZYT2R3aE9YS0lQZ28wS1pIbFpoN2VwYjhycHRTOFJXMFhIdW0zelcydktRYncxTTRtdmFzdi1Kcmc1aUNkVnFJNVRSNDJUbkc1Nzd2Xzg?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "US passes bill to ban prediction market bets on death and war",
+   "c": "International Affairs",
+   "s": "BBC World",
+   "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "d": "22 Dec",
    "sc": 2
   },
@@ -143,14 +231,6 @@
    "c": "International Affairs",
    "s": "Financial Express",
    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1BZemVZdnlIa1Q3c2FUd3hXdkp5TGFmSHpkLTFpUmRMMTM4SmZuVjhjcGpVOXpWcnpRMkdCZGpwTHphM1o0VFFsTVVvemgwUW5YYzJlQVhDb2JvWklRc2h4bjlYT2N1Wi15TXI4LWFGYWRCNVktSlhIeWJwX215S3pWYllxSVFLeTY5ZkJIandvOFRINDFVMkplN1VlbDBHZVVaOHA5YWZENE1CNmFScUoyMzPSAcABQVVfeXFMUFl4dEdmbjBhVzAxR194NHE4anVDN2xzdExVeUhyVFNyZXZWbTduWGttNnJIdld1RTg2UE9iYVpWZFFHSGJoUW1XdXVFTFB4Wld1T3ZCNmhDZm0wMll3OXdCbnVkUi1NXzFKaVNyN3BOWWlTZmh1UGZuS1RadDYzenJzRk1GR05qUFlYUjJPT2c5TVIyUUMwU2J0YlZxY0toNjR3V0VERy1LY2t2MHZOZTZhbVAxLW9lN0Y2RVh5XzMx?oc=5",
-   "d": "22 Dec",
-   "sc": 2
-  },
-  {
-   "t": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "c": "Science & Tech",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
    "d": "22 Dec",
    "sc": 2
   },
@@ -167,6 +247,14 @@
    "c": "Bangladesh Affairs",
    "s": "প্রথম আলো",
    "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6NjJqZTJHN2FRR1p1bTVQZmticnhTYm9iVE1jOVpwQ29RT2xmTWo0blU3YkZTOVNtbzBXZUpTMVNFZGhEeWRzbDk2UWVGcllqLURDQ0VxV29wUjFHZ2pZOU8yTVBITU3SAXRBVV95cUxPYXdmQndYekxfTU92QW1SaWF1LWZiTlkyLVBhc3FKOEtOV0F5ZmZId256RGUyM3F4MHQ5dm0xaHdwSmo5WDAyYWVGMER4a2dEakRxZE9pQVlpa0lGeVZwQXVoVnkzY3J2QlF6b3FtRGU2dkU3Yw?oc=5",
+   "d": "22 Dec",
+   "sc": 2
+  },
+  {
+   "t": "গণমাধ্যম খাতে বড় সংস্কার এবং ‘মিডিয়া লিটারেসি’ নিয়ে জাতীয় ক্যাম্পেইন দরকার: কামাল আহমেদ",
+   "c": "Human Rights / Governance",
+   "s": "প্রথম আলো",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvRF9xNmN6ejdxOUtETDJaaENhYUkxeDN4ZXgtMThpRng4Nk1HVnlNRXd6R0xSczFUc1BiNl96enNsdUs1YVV1RHlBV3dHSXZPMDNhVmRGYlFfLXl20gFqQVVfeXFMUGM2bHUzUlRFcHNtcVl1Q2d2NnRRSUZ3dUUzeXhtemo0RW5pcW1BbkhPRTByUUlkdDdXS1RGMnlxeEhCLVUyb3RMMjRhZ3NDQTRueUZWd2xseFYtWUNNUlJrLUJVTVpubGtBZw?oc=5",
    "d": "22 Dec",
    "sc": 2
   },
@@ -227,98 +315,10 @@
    "sc": 2
   },
   {
-   "t": "সরকারি সহায়তা পান না ৫৩ শতাংশ দরিদ্র পরিবারের নারী, বিবিএসের জরিপ",
-   "c": "Bangladesh Affairs",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93WjZhM1cwaFNyaUVkS2ZDSkg0bTczVTNfTG8zdzJhVElTZmZPeUhMeVJwWk9VaUFmdkhRN1MwZ3UtbFl1Y1djR24tdFdtWEZaUE84eGl6bWZTNll6SUR5V2RQTmxERk3SAXRBVV95cUxQbkZCc2JBUjZNVDlJc3lJQWNWZWJBdXdNV0tfbE5aNFJQczRiQnRhTy1MVUVreHBPbHVQd01BaVRPaHpGWXdLZDVHVmxLUkVjUkhIcU10S2syNjZYTndSdHNOODhSclUyQnhwc1NycDBUY3V4Sg?oc=5",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "US Senate to probe how Trump took US to Iran war",
-   "c": "International Affairs",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ004UUlWcHJaa3F0SE9FckZuRWdtUWNaejBSTTJqMHJPM3RDMVRwMHZzTDVTQ1FSRUsxalhJbk1PeGRKUkhwX3gxTXJGQXQ1QlRmQldOY2NrbjJJSTM1VTh3ejA1TWhmM285RWJtRm5lRnhkM0poaVE5Ny1aT0pod0RZS3JTNEJkLW9YVnRxeVpnZ3kyenVRYm1pamJpS19SWlJHQWZiM0xkSl9EUWc?oc=5",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+   "t": "Beirut port blast judge issues new arrest warrants for former senior officials",
    "c": "International Affairs",
    "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-   "c": "International Affairs",
-   "s": "UN News",
-   "u": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Perplexity's AI agent did $105 million in work in a month on Slack, company says",
-   "c": "Science & Tech",
-   "s": "The Daily Star",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSGJSWjZZUnZFYWFnOU5DN09mZlRsY0o3QWFXQ0o2QVdpODJ0d3pHbm5salpCbjN3ckRnOXE5S05icmVZclEtRDQ4aEhiaVo1anBEaE1WMjVBYUxqSW0yNGFMLUZVZndXQ0FMa0JGbWpxREFvYTBFS04yODR6cjVUaVhmLVQtcGJPeGc5OG1LVVJVWElBd1BaSS01T1RrREs3ZXVySlVUMjB5Nmg4Z3YyREFTWlFLY25ELXJQcTRlcl9kUQ?oc=5",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "চুয়েটের ভর্তি পরীক্ষার তারিখ ঘোষণা, পরীক্ষা বহুনির্বাচনী",
-   "c": "Human Rights / Governance",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CSGpJWjJXWTJJeDgzMEp2TGFCY3BTLXdiSDZWbjdjUlFFRXFVQUpfVUNRdDVDMlNxNkZqTW81WWVjUXRWSDRpWE1pWjFITGJnOVdDMHFNRmEwaFNKeGxVNDdCblRvdkl60gF2QVVfeXFMUGhHR3VlTTdsNWEtZUxnbVJZdGFqM1JtRU9TYUlHNHhnVlRKcjVCQUlNeU15Y0tMVDBlWjltOThiUDRIZHFBZWVydGVpeldkNXp4TFIwdktDRElST2RMT21qUDJVX3BrekZuRFFRQURTcElmZ1NWQQ?oc=5",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "বাংলাদেশের নারী শ্রমিকদের অবদানের ন্যায্য হিস্যা চাইলেন রাশেদ আল মাহমুদ তিতুমীর",
-   "c": "Bangladesh Affairs",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4VUw3Vnl6VHNkM2k0M21DOVZ5WkRCeXlQV2ZYNWFyTkFEb3RqWkgtSDJ0V0liZnJfdzdoMzUyZUx3d3d3TzFmVHpzVGU3dE9oY255YmZNTlZDcnZORGU4SlZuTmFpV1XSAXRBVV95cUxQOGRCQk1KeWIzQVZxbGh6RUJwM2hXbTdhSmJQa2xHVjAxZGZhWklZOEVMUC0ya1VLVW96VDkyTnZubTFzNFlIT3pRMmNOWnhhVXZteU1ONlBXZ0NVU1c1LWNaMnJlNjlTR05UNnVLS1lCR3k2NA?oc=5",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "নির্বাচন নিয়ে বক্তব্য : জামায়াতের রুকন পদ হারালেন শাহজাহান চৌধুরী",
-   "c": "Human Rights / Governance",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83NElkVlF0MGY1eGdmaF9COUxvZ2N1OVJGOXFQUE9MN3FIYnh0Z3NFUWZ3eDJsLXFodE5qbkQ1RFBteHZydVZacTM2eTRqZExiVTV4UjNhdk9hZ9IBZ0FVX3lxTFB1SWVSaWVqU2ltM2w2bWF1RnlheUlRQzhCNnRUYWVSV0VNVERyUGpLVzlpOVZPZ0NMbmYzLVdWa01wYS0zYmtNdkZoZkVxajlFNUFtQVUweUtZbjFYb3NadGY2N18zTjg?oc=5",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "২০২৭ সালের শিক্ষাপ্রতিষ্ঠানে ছুটির তালিকা প্রকাশ, কমল ছুটি, রোজা–ঈদে বন্ধ ১৮ দিন",
-   "c": "Education",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VZ19HamhSSDREUjZIWTJ4NFZwRE5CWnNuejhla21Mb2VtMExCZDB1WmJhbGlGZDFlY2JoaDltSXlCdHlVYkVYUDNGSGpIZ3o4bjdwMk5wc0p3TGvSAWhBVV95cUxOZFp0c1dyUThJUzh0bzVLaEVJNmJPcVNyS3BoUlUzY3FoU0piWDBJSHpRVlNvT0tUMjU2RW54UjdJd2wzZWxvX2x1LTVBWWU0dDJyRWh3c1hrOFFGZkdpaTUwbEJ2clZBRw?oc=5",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "Medicine Traders",
-   "c": "Economy",
-   "s": "TBS News",
-   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tM0JlSXhzUFJaV3NjVVdwbnkwaDZva3laZHYyS2RnUWFhMVBaN01zWWxQVXFqTWg2OVFIbnkxNllfbmliOFBydUhER05pXzJ1OFdHcV9rS0k?oc=5",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "c": "International Affairs",
-   "s": "BBC World",
-   "u": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-   "d": "21 Dec",
-   "sc": 2
-  },
-  {
-   "t": "ব্যাংক থেকে টাকা আনা, রেমিট্যান্সসহ বিকাশের ৫ সেবা বন্ধ",
-   "c": "Economy",
-   "s": "প্রথম আলো",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52WENsYWRWSFpwUXZJaENEbE04YVltM01tZHRDY1k3RndFZnEtdzRueVBONXhic0lKWlJWaW5uSGktbUJsLTd5UG9ES1NCRk5sXzI4Sl9hSWp1VzBUMHZkedIBbkFVX3lxTE1yb1N6NHpLRVVfQTNYZktJdDJ5eGZLdy1FTVFnd2pqalZYLWVLQlp3bzFKaUtRYzQ4QS1PdVJVcFFwbkRMMG5tekVEajVWYmFYUWJhUlpZdzdjNi1DbG9idnBfSXZFaWVQaEpRZERn?oc=5",
+   "u": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
    "d": "21 Dec",
    "sc": 2
   }
